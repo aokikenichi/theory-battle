@@ -54,7 +54,8 @@ def check(browser,width):
  response=p.goto(base)
  assert response.status==200
  checkroute('home')
- assert 'v1.0.0' in p.locator('footer').inner_text()
+ footer=p.locator('footer').inner_text()
+ assert 'v1.0.0' in footer and '初版公開 2026-12-30' in footer
  assert p.locator('[property="og:image"]').get_attribute('content')==canonical+'assets/cover.png'
  assert p.locator('[rel="canonical"]').get_attribute('href')==canonical
  perf=p.evaluate("""() => {let n=performance.getEntriesByType('navigation')[0], d=performance.getEntriesByType('resource').find(e=>e.name.includes('battle.js'));return {loadMs:n.loadEventEnd,domMs:n.domContentLoadedEventEnd,dataMs:d.duration,heapBytes:performance.memory?.usedJSHeapSize||null}}""")
@@ -136,6 +137,20 @@ def check(browser,width):
  button('初期化')
  p.goto(base+'#power');checkroute('power')
  p.reload();checkroute('power');assert p.evaluate('!logbook.length && picks.every(x=>x===null)')
+ if live:
+  nav('rounds')
+  for j in range(3):
+   click(f'button[onclick="selectRound({j})"]')
+   for i in range(1,4):click(f'button[onclick="advance({i})"]')
+   assert p.locator('button[onclick="advance(4)"]').is_disabled()
+   click('.choice');click('button[onclick="advance(4)"]')
+   assert p.locator('.reveal').count()==1
+   for i in [5,6]:click(f'button[onclick="advance({i})"]')
+  nav('evidence');select('争点','R03');select('測定','MEG');click('a.heat')
+  link('network');link('evidence')
+  assert p.evaluate("filters.round==='R03' && filters.method==='MEG'")
+  assert p.locator('#board details[open]').count()==1
+  link('network');assert p.locator('[data-c="C13"]').count()==1
  assert all(u.startswith(base) for u in requests),requests
  assert not errors,errors
  out.append(dict(engine=browser.browser_type.name,version=browser.version,width=width,status=response.status,requests=len(requests),routes=len(routes),scenarios='ABCD',timing=perf,errors=errors))
