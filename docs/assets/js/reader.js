@@ -4,7 +4,7 @@ let page,timer
 function render(){
 clearInterval(timer);timer=null;page=location.hash.slice(1);if(!Object.hasOwn(pages,page))page='home'
 let nav=(p,t)=>`<a class="${page==p?'active':''}" ${page===p?'aria-current="page"':''} href="#${p}">${t||pages[p]}</a>`
-$('head').innerHTML=`<div class=wrap><a href="#home" class=logo>${svg(40,38,'<path fill="#76baff" d="M0 3H25L7 35H0Z"/><path fill="#ff815b" d="M40 35H15L33 3H40Z"/>','TB')}THEORY BATTLE</a><nav>${nav('arena','Battle Arena')+nav('overview','TB-001')+nav('network','Theory Network')+nav('library','Library')+nav('news')+nav('about')}</nav></div>`
+$('head').innerHTML=`<div class=wrap><a href="#home" class=logo>${svg(40,38,'<path fill="#76baff" d="M0 3H25L7 35H0Z"/><path fill="#ff815b" d="M40 35H15L33 3H40Z"/>','TB')}THEORY BATTLE</a><a href="https://aokikenichi.github.io/" class="portal-home" style="font-size:13px;font-weight:600;white-space:nowrap">← 個人サイト TOP</a><nav>${nav('arena','Battle Arena')+nav('overview','TB-001')+nav('network','Theory Network')+nav('library','Library')+nav('news')+nav('about')}</nav></div>`
 $('sub').innerHTML=['home','arena','news','about'].includes(page)?'':`<div class="wrap tabs" role="navigation" aria-label="対決の各章">${Object.keys(pages).slice(2,13).map(p=>nav(p)).join('')}</div>`
 document.querySelector('.tabs .active')?.scrollIntoView({block:'nearest',inline:'center'})
 document.title=(page==='home'?'意識はどのように生まれるのか？ GNWT vs. IIT':pages[page])+' | THEORY BATTLE'
