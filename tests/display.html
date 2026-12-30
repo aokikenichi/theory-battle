@@ -1,0 +1,15 @@
+<!doctype html><html lang="ja"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>TB-001 表示確認</title>
+<style>body{background:#e5edf3;color:#172739;font:16px/1.6 system-ui;margin:14px}button,select{font:inherit;padding:6px 14px;margin:5px 4px}iframe{background:white;border:0;display:block;height:84vh}header{position:sticky;left:0;max-width:94vw}pre{white-space:pre-wrap}</style>
+<header><b>TB-001　ローカル表示確認</b>　表示幅を選び、各画面を操作できます。
+<div><button onclick="change(1366)">1366 px</button><button onclick="change(768)">768 px</button><button onclick="change(390)">390 px</button>
+<select id="route" aria-label="画面" onchange="loadPage()"></select><output id="label"></output></div>
+<small>ZIP を展開した状態で使用。枠幅の比較用です。実機検証は別に行います。画面選択時はアプリを再読み込みします。</small></header>
+<iframe title="表示確認" id="site" width="390"></iframe>
+<script>
+const route=document.getElementById('route'), frame=document.getElementById('site')
+for(let k of 'home arena overview tape power rounds evidence history network math lab next library about news'.split(' '))route.add(new Option(k,k))
+function loadPage(){frame.src='../docs/index.html?review='+route.value+'#'+route.value}
+function change(w){frame.width=w;document.getElementById('label').textContent='表示幅 '+w+' px'}
+change(390);loadPage()
+</script></html>

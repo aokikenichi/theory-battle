@@ -1,0 +1,184 @@
+[
+  [
+    "TB-001",
+    "Where Does Consciousness Happen?",
+    "Consciousness neuroscience",
+    "GNWT / IIT",
+    "直接予測"
+  ],
+  [
+    "TB-002",
+    "The Missing Gravity Battle",
+    "Astrophysics",
+    "Particle dark matter / MOND & modified gravity",
+    "直接予測・スケール依存"
+  ],
+  [
+    "TB-003",
+    "What Does Quantum Mechanics Mean?",
+    "Physics/philosophy",
+    "Copenhagen-family / Everett / Bohm / relational etc.",
+    "解釈・概念"
+  ],
+  [
+    "TB-004",
+    "Is Dark Energy Really Constant?",
+    "Cosmology",
+    "Λ / dynamical DE / modified gravity",
+    "観測モデル"
+  ],
+  [
+    "TB-005",
+    "Why Does the Universe Expand at Two Speeds?",
+    "Cosmology",
+    "Systematics / early new physics / late new physics",
+    "異なる説明"
+  ],
+  [
+    "TB-006",
+    "Does a Black Hole Destroy Information?",
+    "Quantum gravity",
+    "Complementarity / firewall / islands & holography families",
+    "理論・思考実験"
+  ],
+  [
+    "TB-007",
+    "Which Came First: Genes or Metabolism?",
+    "Origin of life",
+    "RNA/replication-first / metabolism-first / compartment-first",
+    "起源シナリオ"
+  ],
+  [
+    "TB-008",
+    "Evolution by Selection or Drift?",
+    "Molecular evolution",
+    "Selectionism / neutral & nearly-neutral theories",
+    "数理・実証"
+  ],
+  [
+    "TB-009",
+    "Who Gets the Credit for Cooperation?",
+    "Evolution",
+    "Kin/inclusive fitness / multilevel selection",
+    "数理的対応＋説明差"
+  ],
+  [
+    "TB-010",
+    "Why Do We Age?",
+    "Evolution/geroscience",
+    "Mutation accumulation / antagonistic pleiotropy / disposable soma & optimization views",
+    "多理論"
+  ],
+  [
+    "TB-011",
+    "Is Language Built In or Built from Use?",
+    "Linguistics",
+    "Generative/nativist / usage-based/constructivist / hybrids",
+    "研究プログラム"
+  ],
+  [
+    "TB-012",
+    "Are Emotions Natural Kinds?",
+    "Psychology",
+    "Basic emotion / psychological construction",
+    "概念＋実証"
+  ],
+  [
+    "TB-013",
+    "Where Does a Memory Live After Years?",
+    "Neuroscience",
+    "Standard systems consolidation / multiple-trace & transformation",
+    "異なる神経予測"
+  ],
+  [
+    "TB-014",
+    "Do We Infer the World or Directly Perceive It?",
+    "Cognitive science",
+    "Predictive processing / ecological direct perception",
+    "パラダイム"
+  ],
+  [
+    "TB-015",
+    "Reward Maximizer or Free-Energy Minimizer?",
+    "Computational neuroscience",
+    "Reinforcement learning / Active Inference",
+    "数理モデル"
+  ],
+  [
+    "TB-016",
+    "Symbols or Neural Networks?",
+    "AI",
+    "Symbolic / connectionist / neuro-symbolic",
+    "研究プログラム"
+  ],
+  [
+    "TB-017",
+    "Predict Pixels/Tokens or Predict Representations?",
+    "AI",
+    "Autoregressive/generative prediction / JEPA-family",
+    "設計軸"
+  ],
+  [
+    "TB-018",
+    "What Does “Cause” Mean in Data?",
+    "Causal inference",
+    "Structural Causal Models / Potential Outcomes",
+    "数理的対応・意味差"
+  ],
+  [
+    "TB-019",
+    "What Is Probability Telling Us?",
+    "Statistics",
+    "Bayesian / frequentist",
+    "方法論"
+  ],
+  [
+    "TB-020",
+    "What Makes Economies Boom and Bust?",
+    "Macroeconomics",
+    "RBC / New Keynesian / financial-cycle approaches",
+    "モデル群"
+  ],
+  [
+    "TB-021",
+    "Why Britain? Why Then?",
+    "Economic history",
+    "High-wage/coal / Great Divergence / institutions & trade explanations",
+    "歴史因果"
+  ],
+  [
+    "TB-022",
+    "Who Reached the Americas First?",
+    "Archaeology",
+    "Clovis-first / post-LGM pre-Clovis / deeper pre-LGM models",
+    "歴史的交代＋年代論争"
+  ],
+  [
+    "TB-023",
+    "What Killed the Dinosaurs?",
+    "Earth science",
+    "Chicxulub-dominant / Deccan-volcanism contribution / combined models",
+    "因果寄与"
+  ],
+  [
+    "TB-024",
+    "How Does Science Progress?",
+    "Philosophy of science",
+    "Popper / Kuhn / Lakatos",
+    "概念・歴史"
+  ],
+  [
+    "TB-025",
+    "Is Mathematics Discovered or Invented?",
+    "Philosophy of mathematics",
+    "Platonism / formalism / nominalism",
+    "存在論"
+  ],
+  [
+    "TB-026",
+    "What Drives Alzheimer’s Disease?",
+    "Medicine/neuroscience",
+    "Amyloid-centric / tau-network / neuroinflammation & multifactorial models",
+    "因果機序"
+  ]
+]

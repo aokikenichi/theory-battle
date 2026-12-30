@@ -1,0 +1,44 @@
+[
+  {
+    "id": "GWT",
+    "authors": "Baars",
+    "body": "作業空間の内容が多くの専門処理へ届く。GNWTの機能的な祖先で、IITのように物理的な基盤を選定しない。",
+    "source": "Baars"
+  },
+  {
+    "id": "GNWT",
+    "authors": "Dehaene・Changeux",
+    "body": "局所処理から広域利用への移行。IITと相互作用を重視するが、使える範囲を問う。",
+    "source": "W3009555114"
+  },
+  {
+    "id": "IIT",
+    "authors": "Tononi・Albantakis",
+    "body": "系自身から見た因果のまとまり。報告への経路がなくても候補を定義できる。",
+    "source": "W4387700987"
+  },
+  {
+    "id": "RPT",
+    "authors": "Lamme",
+    "body": "視覚野の中で信号が戻る再帰処理があれば経験に足りるか。後部重視でIITに近いがΦを要求せず、GNWTの放送より手前を問う。",
+    "source": "W4225414052"
+  },
+  {
+    "id": "HOT",
+    "authors": "Rosenthal・Lau",
+    "body": "見ている状態をさらに表象することが鍵。前頭機能を重視する版もあるが、放送とも既約性とも異なる。",
+    "source": "W4225414052"
+  },
+  {
+    "id": "Predictive Processing",
+    "authors": "Seth・Friston",
+    "body": "感覚の原因を予測し誤差で更新する。再帰は共有できるが、どの推論が経験になるかには追加の仮説を要する。",
+    "source": "W4225414052"
+  },
+  {
+    "id": "Attention Schema",
+    "authors": "Graziano・Webb",
+    "body": "自分の注意の状態を粗くモデル化して自覚を説明する。報告との接点があり、内在的構造を出発点としない。",
+    "source": "AST"
+  }
+]

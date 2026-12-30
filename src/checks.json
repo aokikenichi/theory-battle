@@ -1,0 +1,122 @@
+[
+  {
+    "id": "W2144655282",
+    "year": "2007",
+    "group": "mask",
+    "team": "Del Cul",
+    "stage": "result",
+    "condition": "視覚マスキング・脳波",
+    "prediction": "意識アクセス時の非線形な閾値",
+    "note": "GNWT系・Dehaene参加",
+    "doi": "10.1371/journal.pbio.0050260",
+    "independent": "unresolved"
+  },
+  {
+    "id": "W2051185859",
+    "year": "2009",
+    "group": "intracranial",
+    "team": "Gaillard",
+    "stage": "result",
+    "condition": "マスクされた語・頭蓋内記録",
+    "prediction": "遅い持続活動と長距離相互作用",
+    "note": "GNWT系・著者重複",
+    "doi": "10.1371/journal.pbio.1000061",
+    "independent": "unresolved"
+  },
+  {
+    "id": "W4319825978",
+    "year": "2023",
+    "group": "COG-EXP1",
+    "team": "Melloni",
+    "stage": "protocol",
+    "condition": "比較計画",
+    "prediction": "位置・維持・結合",
+    "note": "計画のみ。EXP2を結果に含めない",
+    "doi": "10.1371/journal.pone.0268577",
+    "independent": "unresolved"
+  },
+  {
+    "id": "W4410019332",
+    "year": "2025",
+    "group": "COG-EXP1",
+    "team": "COGITATE",
+    "stage": "result",
+    "condition": "可視刺激・256名・iEEG/MEG/fMRI",
+    "prediction": "位置・維持・結合",
+    "note": "敵対的共同研究。解析法別に加算しない",
+    "doi": "10.1038/s41586-025-08888-1",
+    "independent": "unresolved"
+  },
+  {
+    "id": "W4415008435",
+    "year": "2025",
+    "group": "COG-EXP1",
+    "team": "Naccache",
+    "stage": "response",
+    "condition": "公表結果への応答",
+    "prediction": "GNWの解釈",
+    "note": "新標本として加算しない",
+    "doi": "10.1093/nc/niaf037",
+    "independent": "unresolved"
+  },
+  {
+    "id": "W4414003363",
+    "year": "2025",
+    "group": "Onoda-fMRI",
+    "team": "Onoda",
+    "stage": "result",
+    "condition": "麻酔・睡眠のfMRI 2データセット",
+    "prediction": "意識低下に伴うΦの低下",
+    "note": "IIT 4.0・5ネットワーク。独立性未確定",
+    "doi": "10.1093/nc/niaf024",
+    "independent": "unresolved"
+  },
+  {
+    "id": "W7148715267",
+    "year": "2026",
+    "group": "Onoda-local",
+    "team": "Onoda",
+    "stage": "result",
+    "condition": "NREMと覚醒・局所回路",
+    "prediction": "局所Φの低下",
+    "note": "同じ筆頭著者。新たな独立群としない",
+    "doi": "10.1093/nc/niag077",
+    "independent": "unresolved"
+  },
+  {
+    "id": "W7131393329",
+    "year": "2026",
+    "group": "animal",
+    "team": "Gibbons",
+    "stage": "protocol",
+    "condition": "霊長類・マウス",
+    "prediction": "GNWTとIITの比較",
+    "note": "事前計画",
+    "doi": "10.1371/journal.pone.0342770",
+    "independent": "unresolved"
+  },
+  {
+    "id": "W7126045922",
+    "year": "2026",
+    "group": "space-blind",
+    "team": "Abbatecola",
+    "stage": "protocol",
+    "condition": "盲点",
+    "prediction": "空間知覚の歪み",
+    "note": "IIT対予測処理・計画文献",
+    "doi": "10.1371/journal.pone.0340593",
+    "independent": "unresolved"
+  },
+  {
+    "id": "W7154963763",
+    "year": "2026",
+    "group": "space-lesion",
+    "team": "Haun",
+    "stage": "protocol",
+    "condition": "暗点",
+    "prediction": "空間知覚への影響",
+    "note": "IIT対予測処理・計画文献",
+    "doi": "10.1371/journal.pone.0352036",
+    "independent": "unresolved"
+  }
+]

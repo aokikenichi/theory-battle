@@ -1,0 +1,73 @@
+[
+  {
+    "start": "GWT",
+    "end": "GNWT",
+    "type": "継承",
+    "reason": "放送の神経実装",
+    "sources": [
+      "Baars",
+      "W3009555114"
+    ]
+  },
+  {
+    "start": "GNWT",
+    "end": "IIT",
+    "type": "競合",
+    "reason": "消失と維持の予測",
+    "sources": [
+      "W3009555114",
+      "W4387700987",
+      "N25"
+    ]
+  },
+  {
+    "start": "HOT",
+    "end": "GNWT",
+    "type": "区別",
+    "reason": "高次表象と利用可能性",
+    "sources": [
+      "W4225414052",
+      "W3009555114"
+    ]
+  },
+  {
+    "start": "RPT",
+    "end": "GNWT",
+    "type": "部分重複",
+    "reason": "再帰の範囲",
+    "sources": [
+      "W4225414052",
+      "W3009555114"
+    ]
+  },
+  {
+    "start": "RPT",
+    "end": "IIT",
+    "type": "部分重複",
+    "reason": "後部の役割",
+    "sources": [
+      "W4225414052",
+      "W4387700987"
+    ]
+  },
+  {
+    "start": "Predictive Processing",
+    "end": "IIT",
+    "type": "相補候補",
+    "reason": "推論過程と構造",
+    "sources": [
+      "W4225414052",
+      "W4387700987"
+    ]
+  },
+  {
+    "start": "Attention Schema",
+    "end": "IIT",
+    "type": "区別",
+    "reason": "注意のモデルと因果構造",
+    "sources": [
+      "AST",
+      "W4387700987"
+    ]
+  }
+]

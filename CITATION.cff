@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite Theory Battle separately from its academic sources."
+title: "THEORY BATTLE — TB-001: Where Does Consciousness Happen?"
+type: software
+authors:
+  - name: "aokikenichi"
+    website: "https://github.com/aokikenichi"
+version: "1.0.0"
+repository-code: "https://github.com/aokikenichi/theory-battle"
+url: "https://aokikenichi.github.io/theory-battle/"

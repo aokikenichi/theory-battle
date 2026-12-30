@@ -1,0 +1,814 @@
+{
+  "Baars": {
+    "id": "Baars",
+    "title": "A Cognitive Theory of Consciousness",
+    "author": "Bernard J. Baars",
+    "year": 1988,
+    "venue": "Cambridge University Press",
+    "doi": null,
+    "url": "https://search.worldcat.org/search?q=isbn:0521301335",
+    "scope": "初版1988、ペーパーバック1993（奥付）",
+    "kind": "書籍",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C04",
+      "C12",
+      "C13"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "W2144895779": {
+    "id": "W2144895779",
+    "title": "Towards a cognitive neuroscience of consciousness: basic evidence and a workspace framework",
+    "author": "Stanislas Dehaene",
+    "year": 2001,
+    "venue": "Cognition",
+    "doi": "10.1016/s0010-0277(00)00123-2",
+    "url": "https://doi.org/10.1016/s0010-0277(00)00123-2",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "枠組み",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C04",
+      "C12"
+    ],
+    "claims": [
+      "G-core"
+    ],
+    "predictions": [],
+    "evidence": []
+  },
+  "W1978983866": {
+    "id": "W1978983866",
+    "title": "A neuronal network model linking subjective reports and objective physiological data during conscious perception",
+    "author": "Stanislas Dehaene, Claire Sergent, Jean‐Pierre Changeux",
+    "year": 2003,
+    "venue": "Proceedings of the National Academy of Sciences",
+    "doi": "10.1073/pnas.1332574100",
+    "url": "https://doi.org/10.1073/pnas.1332574100",
+    "scope": "回路モデル本文",
+    "kind": "回路",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C04",
+      "C12",
+      "C14"
+    ],
+    "claims": [
+      "G-core"
+    ],
+    "predictions": [],
+    "evidence": []
+  },
+  "W2114900706": {
+    "id": "W2114900706",
+    "title": "An information integration theory of consciousness",
+    "author": "Giulio Tononi",
+    "year": 2004,
+    "venue": "BMC Neuroscience",
+    "doi": "10.1186/1471-2202-5-42",
+    "url": "https://doi.org/10.1186/1471-2202-5-42",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "成立",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C05",
+      "C12"
+    ],
+    "claims": [
+      "I-core"
+    ],
+    "predictions": [],
+    "evidence": []
+  },
+  "W2008802771": {
+    "id": "W2008802771",
+    "title": "Ongoing Spontaneous Activity Controls Access to Consciousness: A Neuronal Model for Inattentional Blindness",
+    "author": "Stanislas Dehaene, Jean‐Pierre Changeux",
+    "year": 2005,
+    "venue": "PLoS Biology",
+    "doi": "10.1371/journal.pbio.0030141",
+    "url": "https://doi.org/10.1371/journal.pbio.0030141",
+    "scope": "Results / 神経モデル",
+    "kind": "回路",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C12",
+      "C14"
+    ],
+    "claims": [
+      "G-core"
+    ],
+    "predictions": [],
+    "evidence": []
+  },
+  "W2144655282": {
+    "id": "W2144655282",
+    "title": "Brain Dynamics Underlying the Nonlinear Threshold for Access to Consciousness",
+    "author": "Antoine Del Cul, Sylvain Baillet, Stanislas Dehaene",
+    "year": 2007,
+    "venue": "PLoS Biology",
+    "doi": "10.1371/journal.pbio.0050260",
+    "url": "https://doi.org/10.1371/journal.pbio.0050260",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "実験",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C11",
+      "C12"
+    ],
+    "claims": [
+      "G-bridge"
+    ],
+    "predictions": [],
+    "evidence": [
+      "E43"
+    ]
+  },
+  "W2158935941": {
+    "id": "W2158935941",
+    "title": "Consciousness as Integrated Information: a Provisional Manifesto",
+    "author": "Giulio Tononi",
+    "year": 2008,
+    "venue": "Biological Bulletin",
+    "doi": "10.2307/25470707",
+    "url": "https://doi.org/10.2307/25470707",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "理論",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C05",
+      "C12"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "W2051185859": {
+    "id": "W2051185859",
+    "title": "Converging Intracranial Markers of Conscious Access",
+    "author": "Raphaël Gaillard, Stanislas Dehaene, Claude Adam et al.",
+    "year": 2009,
+    "venue": "PLoS Biology",
+    "doi": "10.1371/journal.pbio.1000061",
+    "url": "https://doi.org/10.1371/journal.pbio.1000061",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "実験",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C11",
+      "C12"
+    ],
+    "claims": [
+      "G-bridge"
+    ],
+    "predictions": [],
+    "evidence": [
+      "E45"
+    ]
+  },
+  "W2015303758": {
+    "id": "W2015303758",
+    "title": "Experimental and Theoretical Approaches to Conscious Processing",
+    "author": "Stanislas Dehaene, Jean‐Pierre Changeux",
+    "year": 2011,
+    "venue": "Neuron",
+    "doi": "10.1016/j.neuron.2011.03.018",
+    "url": "https://doi.org/10.1016/j.neuron.2011.03.018",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "総説",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C12"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "W2102204212": {
+    "id": "W2102204212",
+    "title": "A Theoretically Based Index of Consciousness Independent of Sensory Processing and Behavior",
+    "author": "Adenauer Girardi Casali, Olivia Gosseries, Mario Rosanova et al.",
+    "year": 2013,
+    "venue": "Science Translational Medicine",
+    "doi": "10.1126/scitranslmed.3006294",
+    "url": "https://doi.org/10.1126/scitranslmed.3006294",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "指標",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C11",
+      "C12",
+      "C16"
+    ],
+    "claims": [
+      "I-bridge"
+    ],
+    "predictions": [],
+    "evidence": [
+      "E48"
+    ]
+  },
+  "W1969469858": {
+    "id": "W1969469858",
+    "title": "From the Phenomenology to the Mechanisms of Consciousness: Integrated Information Theory 3.0",
+    "author": "Masafumi Oizumi, Larissa Albantakis, Giulio Tononi",
+    "year": 2014,
+    "venue": "PLoS Computational Biology",
+    "doi": "10.1371/journal.pcbi.1003588",
+    "url": "https://doi.org/10.1371/journal.pcbi.1003588",
+    "scope": "機構・概念構造",
+    "kind": "改訂",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C05",
+      "C12",
+      "C15"
+    ],
+    "claims": [
+      "I-core"
+    ],
+    "predictions": [],
+    "evidence": []
+  },
+  "W2177128208": {
+    "id": "W2177128208",
+    "title": "No-Report Paradigms: Extracting the True Neural Correlates of Consciousness",
+    "author": "Naotsugu Tsuchiya, Melanie Wilke, Stefan Frässle et al.",
+    "year": 2015,
+    "venue": "Trends in Cognitive Sciences",
+    "doi": "10.1016/j.tics.2015.10.002",
+    "url": "https://doi.org/10.1016/j.tics.2015.10.002",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "方法論",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C12"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "W2339840868": {
+    "id": "W2339840868",
+    "title": "Neural correlates of consciousness: progress and problems",
+    "author": "Christof Koch, Marcello Massimini, Mélanie Boly et al.",
+    "year": 2016,
+    "venue": "Nature reviews. Neuroscience",
+    "doi": "10.1038/nrn.2016.22",
+    "url": "https://doi.org/10.1038/nrn.2016.22",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "仮説",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C11",
+      "C12"
+    ],
+    "claims": [
+      "I-bridge"
+    ],
+    "predictions": [],
+    "evidence": [
+      "E47"
+    ]
+  },
+  "W2943959060": {
+    "id": "W2943959060",
+    "title": "The unfolding argument: Why IIT and other causal structure theories cannot explain consciousness",
+    "author": "Adrien Doerig, Aaron Schurger, Kathryn P. Hess et al.",
+    "year": 2019,
+    "venue": "Consciousness and Cognition",
+    "doi": "10.1016/j.concog.2019.04.002",
+    "url": "https://doi.org/10.1016/j.concog.2019.04.002",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "形式的批判",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C05",
+      "C11",
+      "C12"
+    ],
+    "claims": [
+      "I-core"
+    ],
+    "predictions": [],
+    "evidence": [
+      "E49"
+    ]
+  },
+  "W3009555114": {
+    "id": "W3009555114",
+    "title": "Conscious Processing and the Global Neuronal Workspace Hypothesis",
+    "author": "George A. Mashour, Pieter R. Roelfsema, Jean‐Pierre Changeux et al.",
+    "year": 2020,
+    "venue": "Neuron",
+    "doi": "10.1016/j.neuron.2020.01.026",
+    "url": "https://doi.org/10.1016/j.neuron.2020.01.026",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "総説",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C04",
+      "C12",
+      "C13"
+    ],
+    "claims": [
+      "G-core"
+    ],
+    "predictions": [],
+    "evidence": []
+  },
+  "W4225414052": {
+    "id": "W4225414052",
+    "title": "Theories of consciousness",
+    "author": "Anil Kumar Seth, Tim Bayne",
+    "year": 2022,
+    "venue": "Nature reviews. Neuroscience",
+    "doi": "10.1038/s41583-022-00587-4",
+    "url": "https://doi.org/10.1038/s41583-022-00587-4",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "比較",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C03",
+      "C12",
+      "C13"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "W4387700987": {
+    "id": "W4387700987",
+    "title": "Integrated information theory (IIT) 4.0: Formulating the properties of phenomenal existence in physical terms",
+    "author": "Larissa Albantakis, Leonardo S. Barbosa, Graham Findlay et al.",
+    "year": 2023,
+    "venue": "PLoS Computational Biology",
+    "doi": "10.1371/journal.pcbi.1011465",
+    "url": "https://doi.org/10.1371/journal.pcbi.1011465",
+    "scope": "式1–26, 27, 56–59",
+    "kind": "改訂",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C05",
+      "C12",
+      "C13",
+      "C15",
+      "C16"
+    ],
+    "claims": [
+      "I-core"
+    ],
+    "predictions": [],
+    "evidence": []
+  },
+  "W4319825978": {
+    "id": "W4319825978",
+    "title": "An adversarial collaboration protocol for testing contrasting predictions of global neuronal workspace and integrated information theory",
+    "author": "Lucía Melloni, Liad Mudrik, Michael A. Pitts et al.",
+    "year": 2023,
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0268577",
+    "url": "https://doi.org/10.1371/journal.pone.0268577",
+    "scope": "Predictions / 実験計画",
+    "kind": "共同計画",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C07",
+      "C12"
+    ],
+    "claims": [
+      "G-bridge",
+      "I-bridge",
+      "I-core"
+    ],
+    "predictions": [
+      "R01G",
+      "R01I",
+      "R02G",
+      "R02I",
+      "R03G",
+      "R03I"
+    ],
+    "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42"
+    ]
+  },
+  "N25": {
+    "id": "N25",
+    "title": "Adversarial testing of global neuronal workspace and integrated information theories of consciousness",
+    "author": "Cogitate Consortium et al.",
+    "year": 2025,
+    "venue": "Nature",
+    "doi": "10.1038/s41586-025-08888-1",
+    "url": "https://doi.org/10.1038/s41586-025-08888-1",
+    "scope": "Figs.1–4、ED 3–7、Methods",
+    "kind": "共同実験",
+    "checked": "2026-12-30",
+    "license": "CC BY 4.0",
+    "content": [
+      "C01",
+      "C02",
+      "C03",
+      "C06",
+      "C07",
+      "C08",
+      "C09",
+      "C10",
+      "C11",
+      "C12",
+      "C17",
+      "C18",
+      "C19",
+      "C20"
+    ],
+    "claims": [
+      "G-bridge",
+      "I-bridge",
+      "I-core"
+    ],
+    "predictions": [
+      "R01G",
+      "R01I",
+      "R02G",
+      "R02I",
+      "R03G",
+      "R03I"
+    ],
+    "evidence": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07",
+      "E08",
+      "E09",
+      "E10",
+      "E11",
+      "E12",
+      "E13",
+      "E14",
+      "E15",
+      "E16",
+      "E17",
+      "E18",
+      "E19",
+      "E20",
+      "E21",
+      "E22",
+      "E23",
+      "E24",
+      "E25",
+      "E26",
+      "E27",
+      "E28",
+      "E29",
+      "E30",
+      "E31",
+      "E32",
+      "E33",
+      "E34",
+      "E35",
+      "E36",
+      "E37",
+      "E38",
+      "E39",
+      "E40",
+      "E41",
+      "E42"
+    ]
+  },
+  "W4415008435": {
+    "id": "W4415008435",
+    "title": "GNW theoretical framework and the “adversarial testing of global neuronal workspace and integrated information theories of consciousness”",
+    "author": "Lionel Naccache, Claire Sergent, Stanislas Dehaene et al.",
+    "year": 2025,
+    "venue": "Neuroscience of Consciousness",
+    "doi": "10.1093/nc/niaf037",
+    "url": "https://doi.org/10.1093/nc/niaf037",
+    "scope": "GNW ignition after stimulus offset",
+    "kind": "応答",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C06",
+      "C09",
+      "C11",
+      "C12"
+    ],
+    "claims": [
+      "G-bridge"
+    ],
+    "predictions": [
+      "R02G"
+    ],
+    "evidence": [
+      "E06",
+      "E27",
+      "E29"
+    ]
+  },
+  "W7131393329": {
+    "id": "W7131393329",
+    "title": "Protocol for testing global neuronal workspace and integrated information theories of consciousness in non-human primates and mice",
+    "author": "Matilda Gibbons, Ethan G. McBride, Raghuram Holenarasipura Venkatasubbaiah et al.",
+    "year": 2026,
+    "venue": "PLoS ONE",
+    "doi": "10.1371/journal.pone.0342770",
+    "url": "https://doi.org/10.1371/journal.pone.0342770",
+    "scope": "書誌／要旨、全文未再照合",
+    "kind": "計画",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C12"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "Blink": {
+    "id": "Blink",
+    "title": "Timing of the brain events underlying access to consciousness during the attentional blink",
+    "author": "Sergent, Baillet & Dehaene",
+    "year": 2005,
+    "venue": "Nature Neuroscience",
+    "doi": "10.1038/nn1549",
+    "url": "https://doi.org/10.1038/nn1549",
+    "scope": "PubMed Abstract",
+    "kind": "実験",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C04",
+      "C11",
+      "C12"
+    ],
+    "claims": [
+      "G-bridge"
+    ],
+    "predictions": [],
+    "evidence": [
+      "E44"
+    ]
+  },
+  "Rival": {
+    "id": "Rival",
+    "title": "Binocular rivalry: frontal activity relates to introspection and action but not to perception",
+    "author": "Frässle et al.",
+    "year": 2014,
+    "venue": "J Neurosci",
+    "doi": "10.1523/JNEUROSCI.4403-13.2014",
+    "url": "https://doi.org/10.1523/JNEUROSCI.4403-13.2014",
+    "scope": "PubMed Abstract",
+    "kind": "実験",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C03",
+      "C04",
+      "C11",
+      "C12"
+    ],
+    "claims": [
+      "G-bridge"
+    ],
+    "predictions": [],
+    "evidence": [
+      "E46"
+    ]
+  },
+  "AST": {
+    "id": "AST",
+    "title": "The attention schema theory: a mechanistic account of subjective awareness",
+    "author": "Graziano & Webb",
+    "year": 2015,
+    "venue": "Front Psychol",
+    "doi": "10.3389/fpsyg.2015.00500",
+    "url": "https://doi.org/10.3389/fpsyg.2015.00500",
+    "scope": "PubMed Abstract",
+    "kind": "理論",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C13"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "Iwiki": {
+    "id": "Iwiki",
+    "title": "Supplement of Adversarial Collaboration",
+    "author": "Boly, Koch & Tononi",
+    "year": null,
+    "venue": "IIT Wiki",
+    "doi": null,
+    "url": "https://www.iit.wiki/validation/arc-cogitate-supplement",
+    "scope": "予測1–3・記録範囲",
+    "kind": "提唱者解釈",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C10",
+      "C11"
+    ],
+    "claims": [
+      "I-bridge"
+    ],
+    "predictions": [
+      "R03I"
+    ],
+    "evidence": [
+      "E11",
+      "E13",
+      "E14",
+      "E34",
+      "E36",
+      "E38",
+      "E40",
+      "E42"
+    ]
+  },
+  "DCM": {
+    "id": "DCM",
+    "title": "Testing the Spatiotemporal Predictions of Global Neuronal Workspace Theory and Integrated Information Theory",
+    "author": "Bandara, Rowe & Garrido",
+    "year": 2026,
+    "venue": "bioRxiv",
+    "doi": "10.64898/2026.07.16.738188",
+    "url": "https://doi.org/10.64898/2026.07.16.738188",
+    "scope": "Abstract",
+    "kind": "再解析・未査読",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C12",
+      "C17"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "Owen": {
+    "id": "Owen",
+    "title": "Have grand theories of consciousness earned their keep?",
+    "author": "Owen & Goodale",
+    "year": 2026,
+    "venue": "Neuron",
+    "doi": "10.1016/j.neuron.2026.08.020",
+    "url": "https://doi.org/10.1016/j.neuron.2026.08.020",
+    "scope": "要旨・公開抜粋",
+    "kind": "論評",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C11",
+      "C12"
+    ],
+    "claims": [
+      "I-core"
+    ],
+    "predictions": [],
+    "evidence": [
+      "E50"
+    ]
+  },
+  "OSF": {
+    "id": "OSF",
+    "title": "COGITATE registration",
+    "author": "Cogitate Consortium",
+    "year": null,
+    "venue": "OSF",
+    "doi": null,
+    "url": "https://osf.io/92tbg/",
+    "scope": "本文から所在確認・版未取得",
+    "kind": "登録",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C07"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "Release": {
+    "id": "Release",
+    "title": "Overview of COGITATE",
+    "author": "Cogitate Consortium",
+    "year": null,
+    "venue": "Data Release",
+    "doi": null,
+    "url": "https://cogitate-consortium.github.io/cogitate-data/02_overview/",
+    "scope": "公開案内のみ",
+    "kind": "データ",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "Code": {
+    "id": "Code",
+    "title": "Cogitate MSP1",
+    "author": "Cogitate Consortium",
+    "year": null,
+    "venue": "GitHub",
+    "doi": null,
+    "url": "https://github.com/Cogitate-consortium/cogitate-msp1",
+    "scope": "リポジトリ確認・未実行",
+    "kind": "コード",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  },
+  "OA": {
+    "id": "OA",
+    "title": "OpenAlex snapshot 1988–2026",
+    "author": "OpenAlex",
+    "year": 2026,
+    "venue": "OpenAlex",
+    "doi": null,
+    "url": "https://openalex.org/",
+    "scope": "研究活動の年別集計・書誌",
+    "kind": "書誌",
+    "checked": "2026-12-30",
+    "license": null,
+    "content": [
+      "C06",
+      "C18",
+      "C19"
+    ],
+    "claims": [],
+    "predictions": [],
+    "evidence": []
+  }
+}
