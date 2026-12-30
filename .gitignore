@@ -1,0 +1,10 @@
+.venv/
+TB_Step3B/
+*.zip
+__pycache__/
+.DS_Store
+.env*
+*.log
+.tmp/
+validation/
+TB_Step4_Release_Preview.html
