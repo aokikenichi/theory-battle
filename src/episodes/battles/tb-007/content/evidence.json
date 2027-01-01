@@ -1,0 +1,158 @@
+[
+  {
+    "id": "TB-007-E01",
+    "round": "TB-007-R01",
+    "theory": [
+      "TB-007-T01"
+    ],
+    "claimId": "TB-007-C01",
+    "claim": "RNA 自体が働く",
+    "argument": "タンパク質酵素なしの切りつなぎ",
+    "condition": "テトラヒメナ由来 RNA",
+    "result": "自己スプライシングが観察された。",
+    "status": "支持",
+    "interpretation": "情報と触媒の両機能が可能。",
+    "limit": "自己複製を測った実験ではない。",
+    "dataset": "TB-007-SPLICE",
+    "sources": [
+      "TB-007-S02"
+    ]
+  },
+  {
+    "id": "TB-007-E02",
+    "round": "TB-007-R01",
+    "theory": [
+      "TB-007-T01"
+    ],
+    "claimId": "TB-007-C02",
+    "claim": "小さな RNA でも写せる",
+    "argument": "自己と相補鎖を個別に検査",
+    "condition": "実験室で選抜した45塩基の QT45",
+    "result": "別条件の二つの合成で各約0.2%の収率。",
+    "status": "部分的",
+    "interpretation": "小さくても複雑な働きは可能。",
+    "limit": "連続した自律増殖や自然発生を示さない。",
+    "dataset": "TB-007-QT45",
+    "sources": [
+      "TB-007-S07"
+    ]
+  },
+  {
+    "id": "TB-007-E03",
+    "round": "TB-007-R02",
+    "theory": [
+      "TB-007-T02"
+    ],
+    "claimId": "TB-007-C03",
+    "claim": "代謝の一部は非生物的に生じる",
+    "argument": "生成物と回路の重なりを確認",
+    "condition": "鉄を含む実験系",
+    "result": "クエン酸回路の中間体11種のうち9種を報告。",
+    "status": "支持",
+    "interpretation": "共通の化学がある。",
+    "limit": "9/11 は反応速度やサイクル完成率ではない。",
+    "dataset": "TB-007-FE",
+    "sources": [
+      "TB-007-S06"
+    ]
+  },
+  {
+    "id": "TB-007-E04",
+    "round": "TB-007-R02",
+    "theory": [
+      "TB-007-T02"
+    ],
+    "claimId": "TB-007-C04",
+    "claim": "触媒同士の支え合いは定義できる",
+    "argument": "供給から構成でき、触媒が集合内か供給にあるか",
+    "condition": "RAF の形式系",
+    "result": "該当部分集合を探すアルゴリズムがある。",
+    "status": "数学的帰結",
+    "interpretation": "集合としての閉じ方を検査できる。",
+    "limit": "濃度・エネルギー収支や最初の立ち上がりは別。",
+    "dataset": "TB-007-RAF",
+    "sources": [
+      "TB-007-S04"
+    ]
+  },
+  {
+    "id": "TB-007-E05",
+    "round": "TB-007-R03",
+    "theory": [
+      "TB-007-T03"
+    ],
+    "claimId": "TB-007-C05",
+    "claim": "境界が世代をつくる",
+    "argument": "膜の面積変化と分裂を見る",
+    "condition": "モデル小胞",
+    "result": "成長と分裂を実験で示した。",
+    "status": "部分的",
+    "interpretation": "物理的な世代交代の一面。",
+    "limit": "機能の継承は別に必要。",
+    "dataset": "TB-007-VESICLE",
+    "sources": [
+      "TB-007-S11"
+    ]
+  },
+  {
+    "id": "TB-007-E06",
+    "round": "TB-007-R03",
+    "theory": [
+      "TB-007-T01",
+      "TB-007-T03"
+    ],
+    "claimId": "TB-007-C06",
+    "claim": "境界と鋳型反応は両立可能",
+    "argument": "内部で合成を確かめる",
+    "condition": "モデル原始細胞",
+    "result": "膜内で非酵素的な鋳型依存 RNA 合成が観察された。",
+    "status": "相補的",
+    "interpretation": "区画と複製の接点になる。",
+    "limit": "一世代の完全な複製を示さない。",
+    "dataset": "TB-007-MEM",
+    "sources": [
+      "TB-007-S05"
+    ]
+  },
+  {
+    "id": "TB-007-E07",
+    "round": "TB-007-R04",
+    "theory": [
+      "TB-007-T01",
+      "TB-007-T02",
+      "TB-007-T03"
+    ],
+    "claimId": "TB-007-C07",
+    "claim": "材料の起源は共有し得る",
+    "argument": "異なる分子群への分岐を比べる",
+    "condition": "前生物的化学のモデル",
+    "result": "RNA・タンパク質・脂質前駆体につながる経路が報告された。",
+    "status": "相補的",
+    "interpretation": "独立に全部を発明する必要が減る。",
+    "limit": "全段階の自然な共存は未確認。",
+    "dataset": "TB-007-COMMON",
+    "sources": [
+      "TB-007-S09"
+    ]
+  },
+  {
+    "id": "TB-007-E08",
+    "round": "TB-007-R04",
+    "theory": [
+      "TB-007-T02"
+    ],
+    "claimId": "TB-007-C08",
+    "claim": "環境が駆動力になり得る",
+    "argument": "地球化学の供給能力をみる",
+    "condition": "初期地球を模した地球化学と現生微生物を用いる系",
+    "result": "水素依存の代謝を支える化学が報告された。",
+    "status": "条件付き",
+    "interpretation": "環境条件を絞る手掛かり。",
+    "limit": "現生の代謝にエネルギーを供給できても、代謝の自然発生や当時の生物は特定できない。",
+    "dataset": "TB-007-GEO",
+    "sources": [
+      "TB-007-S08",
+      "TB-007-S10"
+    ]
+  }
+]

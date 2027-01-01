@@ -1,0 +1,132 @@
+[
+  {
+    "id": "TB-011-S01",
+    "by": "Crain & Nakayama 1987",
+    "title": "Structure Dependence in Grammar Formation",
+    "doi": "10.2307/415004",
+    "url": "https://doi.org/10.2307/415004",
+    "verification": "実験1・抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S02",
+    "by": "Saffran et al. 1996",
+    "title": "8か月児の統計学習",
+    "doi": "10.1126/science.274.5294.1926",
+    "url": "https://doi.org/10.1126/science.274.5294.1926",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S03",
+    "by": "Akhtar & Tomasello 1997",
+    "title": "語順と動詞形態の生産性",
+    "doi": "10.1037/0012-1649.33.6.952",
+    "url": "https://doi.org/10.1037/0012-1649.33.6.952",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S04",
+    "by": "Ambridge et al. 2008",
+    "title": "複雑な疑問文を再検査",
+    "doi": "10.1080/03640210701703766",
+    "url": "https://doi.org/10.1080/03640210701703766",
+    "verification": "抄録・課題設計",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S05",
+    "by": "McCoy et al. 2020",
+    "title": "階層的な帰納バイアスの源",
+    "doi": "10.1162/tacl_a_00304",
+    "url": "https://doi.org/10.1162/tacl_a_00304",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S06",
+    "by": "Evans & Levinson 2009",
+    "title": "言語の多様性からの批判",
+    "doi": "10.1017/S0140525X0999094X",
+    "url": "https://doi.org/10.1017/S0140525X0999094X",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S07",
+    "by": "Pullum & Scholz 2002",
+    "title": "刺激の貧困の経験的吟味",
+    "doi": "10.1515/tlir.19.1-2.9",
+    "url": "https://doi.org/10.1515/tlir.19.1-2.9",
+    "verification": "書誌",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S08",
+    "by": "Chomsky 1965",
+    "title": "Aspects of the Theory of Syntax",
+    "doi": null,
+    "url": "https://mitpress.mit.edu/9780262030113/aspects-of-the-theory-of-syntax/",
+    "verification": "出版社書誌",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S09",
+    "by": "Tomasello 2001",
+    "title": "First steps toward a usage-based theory of language acquisition",
+    "doi": "10.1515/cogl.2001.012",
+    "url": "https://doi.org/10.1515/cogl.2001.012",
+    "verification": "大学書誌・本文抜粋",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S10",
+    "by": "Yang et al. 2026",
+    "title": "関係を学ぶ BabyLM の事前学習",
+    "doi": null,
+    "url": "https://aclanthology.org/2026.babylm-main.64/",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S11",
+    "by": "TalkBank 2026閲覧",
+    "title": "CHILDES 言語別索引",
+    "doi": null,
+    "url": "https://talkbank.org/childes/access/",
+    "verification": "利用案内",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S12",
+    "by": "Brown 1973 / TalkBank",
+    "title": "Brown 英語コーパス",
+    "doi": null,
+    "url": "https://talkbank.org/childes/access/Eng-NA/Brown.html",
+    "verification": "参加者数・年齢幅のみ",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-011-S13",
+    "by": "TalkBank 2026閲覧",
+    "title": "Basic Rules for Data Usage",
+    "doi": null,
+    "url": "https://talkbank.org/0share/rules.html",
+    "verification": "規則",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  }
+]

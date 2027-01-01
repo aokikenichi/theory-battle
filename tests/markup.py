@@ -13,6 +13,8 @@ for key,s in views.items():
   if a.startswith('#'):
    assert a[1:] in views,a
    routes.add(a[1:])
+  elif a.startswith('battles/'):
+   assert a in {f'battles/tb-{k:03}/' for k in (2,7,11,19,23)} and Path('docs',a,'index.html').exists()
   else:
    u=urlparse(a)
    assert u.scheme=='https' and u.netloc and 'undefined' not in a and ' ' not in a,a

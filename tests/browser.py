@@ -93,7 +93,7 @@ with sync_playwright() as p:
   if os.getenv('CHROME') and engine=='chromium':opt['executable_path']=os.environ['CHROME']
   br=getattr(p,engine).launch(**opt)
   try:
-   for filename in [Path('TB_Step4_Release_Preview.html'),Path('docs/index.html')]:
+   for filename in [Path('docs/index.html')]:
     for width in [1366,768,390]:print(engine,width,filename,flush=True);check(br,filename.resolve().as_uri(),width)
   finally:
    br.close()

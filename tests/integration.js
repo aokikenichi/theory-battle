@@ -1,8 +1,7 @@
 // Executes the application against a minimal element adapter, not a browser.
 const fs=require('fs'),vm=require('vm'),assert=require('assert/strict')
 const read=p=>fs.readFileSync(p,'utf8'),base='docs/'
-let src=read('TB_Step4_Release_Preview.html')
-assert.equal(src,read('docs/index.html').replace(/<script src="([^"]+)"><\/script>/g,(_,p)=>'<script>'+read(base+p)+'</script>').replace(/<link rel="stylesheet" href="([^"]+)">/,(_,p)=>'<style>'+read(base+p)+'</style>'))
+let src=read('docs/index.html').replace(/<script src="([^"]+)"><\/script>/g,(_,p)=>'<script>'+read(base+p)+'</script>').replace(/<link rel="stylesheet" href="([^"]+)">/,(_,p)=>'<style>'+read(base+p)+'</style>')
 let results=[],markup={},now=()=>performance.now(),elems={},fire=null
 function element(id){return elems[id]??={id,innerHTML:'',querySelectorAll:()=>[],focus(){},scrollIntoView(){},querySelector:()=>element('empty')}}
 const ctx=vm.createContext({location:{hash:'#home'},scrollTo(){},document:{getElementById:element,querySelector:s=>element(s),querySelectorAll:()=>[]},setInterval(fn){fire=fn;return 1},clearInterval(){fire=null}})

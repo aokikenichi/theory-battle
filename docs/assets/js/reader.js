@@ -4,10 +4,10 @@ let page,timer
 function render(){
 clearInterval(timer);timer=null;page=location.hash.slice(1);if(!Object.hasOwn(pages,page))page='home'
 let nav=(p,t)=>`<a class="${page==p?'active':''}" ${page===p?'aria-current="page"':''} href="#${p}">${t||pages[p]}</a>`
-$('head').innerHTML=`<div class=wrap><a href="#home" class=logo>${svg(40,38,'<path fill="#76baff" d="M0 3H25L7 35H0Z"/><path fill="#ff815b" d="M40 35H15L33 3H40Z"/>','TB')}THEORY BATTLE</a><a href="https://aokikenichi.github.io/" class="portal-home" style="font-size:13px;font-weight:600;white-space:nowrap">← 個人サイト TOP</a><nav>${nav('arena','Battle Arena')+nav('overview','TB-001')+nav('network','Theory Network')+nav('library','Library')+nav('news')+nav('about')}</nav></div>`
+$('head').innerHTML=`<div class=wrap><a href="#home" class=logo aria-label="Theory Battle Home">${svg(40,38,'<path fill="#76baff" d="M0 3H25L7 35H0Z"/><path fill="#ff815b" d="M40 35H15L33 3H40Z"/>','TB')}THEORY BATTLE</a><a href="https://aokikenichi.github.io/" class="portal-home" style="font-size:13px;font-weight:600;white-space:nowrap">← 個人サイト TOP</a><nav>${nav('arena','Battle Arena')+nav('overview','TB-001 意識研究')+nav('news')+nav('about')}</nav></div>`
 $('sub').innerHTML=['home','arena','news','about'].includes(page)?'':`<div class="wrap tabs" role="navigation" aria-label="対決の各章">${Object.keys(pages).slice(2,13).map(p=>nav(p)).join('')}</div>`
 document.querySelector('.tabs .active')?.scrollIntoView({block:'nearest',inline:'center'})
-document.title=(page==='home'?'意識はどのように生まれるのか？ GNWT vs. IIT':pages[page])+' | THEORY BATTLE'
+document.title=(page==='home'?'Where Great Ideas Clash. 学問を遊び直す。':pages[page])+' | THEORY BATTLE'
 view.innerHTML=({home,arena,overview,tape,power,rounds,evidence,history:chronicle,network,math,lab,next,library,about,news})[page]() + supplement(page)
 centerPlot();scrollTo(0,0);afterView()
 }
@@ -24,11 +24,43 @@ return `<g transform="${flip?'translate(640 0) scale(-1 1)':''}" stroke="${color
 return svg(640,440,`<circle cx="320" cy="220" r="211" stroke="#486178" stroke-dasharray="2 6" fill="none"/><path d="M320 10V430M0 210H640" stroke="#8091a5" stroke-dasharray="4 8"/>${face('#62afff',0)+face('#ff865c',1)}<circle cx="320" cy="211" r="6" fill="#ffca60"/>`,'意識に向き合う二つの視点。放射状の共有と相互結合を描いた表紙イラスト')
 }
 const duel='<div class=duel><span class=g>GNWT</span> <i>vs.</i> <span class=i>IIT</span></div>'
+const battles=D.arena.cards.map(c=>location.protocol==='file:'&&c.route.endsWith('/')?
+ {...c,route:c.route+'index.html'}:c)
+const planned=D.catalog.filter(([id])=>!battles.some(c=>c.id===id))
+const total=k=>battles.reduce((a,c)=>a+c[k],0)
+function cards(){
+ return '<div class="matches">'+battles.map(c=>`
+ <a class="match" href="${c.route}" data-id="${c.id}">
+  <div class="poster">${c.id==='TB-001'?faces():`<img alt="${c.alt}" src="${c.image}" loading="lazy">`}</div>
+  <div class="synopsis"><div class="serial">${c.id}　/　${c.subject}</div>
+   <h3>${c.ja}</h3><div class="en" lang="en">${c.title}</div>
+   <p>${c.match}</p><div class="hook">${c.description}</div>
+   <div class="card-end">${c.rounds} Rounds　${c.labs} Labs <span aria-hidden="true">→</span></div>
+  </div>
+ </a>`).join('')+'</div>'
+}
 function home(){
-$('sub').innerHTML=`<div class=night><div class="wrap hero"><div>${tag('TB–001　 /　 Consciousness　 •　特集')}<h1>意識はどのように<br>生まれるのか？</h1>${duel}<p>顔が見えた。その瞬間、脳で何が起きた？<br><b class=g>情報の広い共有</b>と<b class=i>切り離せない因果構造</b>。<br>二つの理論が挑んだ実験で、あなたも予想しよう。</p><div class=row>${go('overview','対決の概要','gold')}${`<a class=btn href="#rounds" onclick="selectRound(1,false)">消えた瞬間を予想する →</a>`}</div></div>${faces()}</div><div class="wrap strip"><span>Where Great Ideas Clash.</span><small>NEUROSCIENCE　 /　 WHERE DOES CONSCIOUSNESS HAPPEN?</small></div></div>`
+ $('sub').innerHTML=`<div class="night hall"><div class="wrap hero">
+ <div class="pitch"><div class="signature">KENICHI AOKI　 /　 THEORY BATTLE</div>
+ <h1 lang="en">Where Great <br>Ideas <em>Clash.</em></h1>
+ <h2>学問を遊び直す。</h2>
+ <p>実験や観測の結果を予想し、証拠を読む。<br>数理モデルを動かすと、考えは変わるだろうか。</p>
+ <div class=row>${go('arena','Battle Arena へ','gold')}${go('overview','意識の対決から始める','')}</div></div>
+ <div class=panorama>${battles.filter(c=>c.id!=='TB-001').map(c=>`<a href="${c.route}" aria-label="${c.ja}"><img alt="" src="${c.image}"><span>${c.subject}</span></a>`).join('')}</div></div>
+ <div class="wrap numbers">${[[battles.length,'Battles'],[total('rounds'),'Rounds'],[total('visualizations'),'Visualizations'],[total('labs'),'Interactive Labs']].map(([n,t])=>`<div><b>${n}</b> ${t}</div>`).join('')}</div></div>`
+ return `<div class="row wide lineup"><h2>どの問いに挑む？</h2><a href="#arena">論争の形式から選ぶ →</a></div>`+cards()+
+ '<section class=classic>'+tag('Spotlight　 /　TB-001　意識研究')+classic()+'</section>'
+}
+function arena(){
+ return title('Battle Arena','次は、どの問いへ？','6分野の論争を、予想と検証でたどろう。対戦カードから各分野の概要へ進めます。')+
+ '<h2 class="tag">公開中　 /　'+battles.length+' Battles</h2>'+cards()+
+ '<section><h2>体験から選ぶ</h2><div class=paths>'+battles.map(c=>`<a href="${c.route}"><b>${c.kind} ↗</b><br>${c.subject}　${c.description}</a>`).join('')+'</div></section>'+
+ `<section class=future-list><div class=tag>Future Battles　 /　${planned.length}</div><h2>これからの対決候補</h2>
+ <p>すべて未制作です。掲載順は制作順を示しません。</p>${planned.map(([id,t,f,p,k])=>`<article class="rule"><div class="tag">${id}　/　${f}</div><h3 lang="en">${t}</h3>${p}<br><small>未制作　/　${k}</small></article>`).join('')}</section>`
+}
+function classic(){
 return `<div class=two><a class=feature href="#rounds" onclick="selectRound(1,false)">${tag('01　 /　 The Rounds　科学的な直接対決　↗')}<h2>二つの理論が、同じ実験に挑んだ。</h2><p>提唱者たちが結果を見る前に予測を決めた。あなたなら、顔が消えた瞬間にも脳は反応すると予想する？</p>${timeline()}<small>COGITATE　 •　 256 人　 /　 3 手法　 /　 Nature 2025</small></a><a class=feature href="#power">${tag('02　 /　 Power Balance　研究勢力の対決　↗')}<h2>両説を扱う文献が、8報から16報へ。</h2><p>全体では3報増。年を動かして、二つの理論が交わる研究を探そう。</p>${bars([[`2020–22　${encounter(2022).label}`,encounter(2022).ratio],[`2023–25　${encounter(2025).label}`,encounter(2025).ratio]],.2)}<small>横軸 0–20%　 /　 Balanced・共通文献の割合</small></a></div><section>${go('arena','26の問いを見る','')}</section>`}
 function bars(l,max){return l.map(([t,v])=>`<b>${t}</b><div class=meter><b style="width:${v/max*100}%"></b></div>`).join('')}
-function arena(){return title('Battle Arena','次は、どの問いへ？','TB-001 を体験できます。残り25件は未制作の候補です。掲載順は制作・公開順を示しません。')+D.catalog.map(([id,t,f,p,k])=>`<div class="rule row wide"><div>${tag(id+'　/　'+f)}<h3>${t}</h3>${p}</div>${id!=='TB-001'?'<small>未制作　/　'+k+'</small>':go('overview','対決を開く')}</div>`).join('')}
 function overview(){return title('TB-001　 /　 Where Does Consciousness Happen?','意識はどのように生まれるのか？')+duel+`<div class=two><div><h2 class=g>共有できること。</h2>顔の情報が記憶や判断、行動へ広く届く。GNWTが問うのは、その情報を意識して使えるようになる仕組みだ。</div><div><h2 class=i>切り離せないこと。</h2>目と鼻と口が、一つの顔として経験される。IITはその経験のあり方を、系自身の分割できない因果構造に求める。</div></div><div class="panel night">${tag('The main event　/　COGITATE')}<h2>顔が消えたとき、もう一度「点火」するか。</h2><p>複数の研究室が組み、見ているものの中身を脳活動から読み取った。実験の三つの問いを、あなたも追ってみよう。</p>${roundLinks()}</div><div class=row>${go('tape','まず理論を比べる')}${go('power','研究史をたどる','')}${go('lab','モデルを動かす','')}</div>`}
 function diagram(i){
 let nodes=[[58,55],[206,55],[58,166],[206,166],[132,110]]
@@ -45,8 +77,17 @@ function timeline(pred=false){return svg(520,pred?158:83,`<rect x="92" y="25" wi
 function mathReading(){return title('Mathematical Foundations','同じ「情報」に、二つの計算。')+`${intro(14)}<h2 class=g>信号が自分を強めるとき</h2><p>再帰入力が小さな差を増幅する様子を、一つの集団活動 x で考える。</p><div class=formula>x(t+1) = 1 / (1 + exp[−(w x(t) + u − θ)])</div><p>x は0〜1の活動、w は再帰の強さ、u は刺激、θ は閾値。w=6、u=0、θ=3 なら x=0.5 は次も0.5。0.6なら約0.646に広がる。中心での傾きは1.5。</p><p>こうした非線形な状態遷移は点火を考える手掛かり。局所の増幅だけでは大域共有を説明しきれない。</p><small>教育用の離散式。GNWT共通の定義式ではありません。${paper('W1978983866','2003 神経回路モデル')}</small><section>${intro(15)}<h2 class=i>系の中から見た違い　/　IIT 4.0</h2><p>二つのビットが互いをコピーする。今が 01 なら次は 10。遷移確率表（TPM）の各行は、今の状態を固定したときの未来の分布になる。</p>${table(['現在 ＼ 未来','00','01','10','11'],['00','01','10','11'].map((x,j)=>[x,...[0,2,1,3].map(k=>+(j==k))]))}<div class=formula>iiₑ(s,e) = p(e | do(s)) log₂ [ p(e | do(s)) / p(e) ]</div><p>この系で s=11 を設定したとき、未来 e=11 の確率は1。全入力を一様に介入した基準では1/4。したがって効果側の内在情報は 1 × log₂ 4 = 2 ibits。片方の入力を公平な乱数に置き換えると、11になる確率は1/2に下がる。</p>${det('ここから Φ までに何が必要か','未来への効果と、過去の原因に対する制約を各分布で調べる。方向を区別した分割（Partition）を比べ、規定の正規化で最小分割を選ぶ。系の統合情報 φₛ を候補系間で比較し、複合体（Complex）を特定。その内部の区別（Distinctions）と関係（Relations）を展開したものが Φ 構造。上の2 ibits はその値ではない。')}${paper('W4387700987','IIT 4.0 原典')}　${paper('W1969469858','旧版 3.0 は別定義')}</section>${go('lab','回路を切ってみる')}`}
 function nextReading(){return title('What Would Change Your Mind?','次に、何を見たら考えが変わる？','以下は編集部による追試の提案です。提唱者の事前合意は研究計画で確認できます。') +intro(17)+D.round.map((r,j)=>`<section>${tag(r.title+'　/　あなたの予想　'+(r.choices.split('／')[picks[j]]||'未選択')+'　'+updates[j])}<h3>${r.next}</h3>${['課題をそろえても後部だけに細部が残るなら、あらゆる内容が前頭部で読めるという仮説は狭める必要がある。','更新が必要な場合だけ点火するなら、刺激の消失とワークスペース更新を分けて考える。','陽性対照で感度を確保しても後部の持続同期が出なければ、統合をその同期で測る根拠を再検討する。'][j]}</section>`).join('')+`<p>経験を形づくることと、経験を使えること。二つの理論が違う段階を説明する可能性も残る。両者をつなぐなら、どちらか一方では出せない予測が欲しい。</p><h3>編集企画　/　事前登録の3問とは別の比較</h3><p>Core Question　→　<a href='#tape'>経験とアクセス</a>　｜　Levels of Consciousness　→　<a href='#lab' onclick='labID=4'>PCI Explorer</a>　｜　Falsifiability　→　<a href='#history'>反証可能性をめぐる論争史</a></p>${refs()}<div class=row>${go('arena','別の問いを探す')}${go('rounds','予想を見直す','')}</div>`}
 function library(){return title('Library & Methods','数字と予測の出どころ')+`<h2>COGITATE Consortium et al.</h2><p>Adversarial testing of global neuronal workspace and integrated information theories of consciousness. Nature, 2025-04-30.</p>${refs()}<p>${link('https://osf.io/92tbg/','事前登録')}　${link('https://cogitate-consortium.github.io/cogitate-data/02_overview/','公開データ')}　${paper('W4415008435','GNW側の応答')}</p><div class=note>検証したのは、はっきり見える刺激について両陣営が合意した神経活動の予測です。意識そのものの同定や理論全体の勝敗には踏み込みません。</div><h2>実験データの範囲</h2>${table(['区分','このサイトでの扱い'],[['A　原著の定量値','図説明・本文の記述値27件を抜粋、翻訳・再構成'],['B　解析済み配列','未取得'],['C　公開生データの再解析','未実施'],['D　模式図','独自作図。波形や脳座標の再現ではありません']])}<p>原著の報告に沿った整理です。登録時点の版と変更履歴、補足資料全体の照合、第三者による二重抽出は未完了です。全候補の本文精査、独立検証の網羅、提唱者の全条件への見解の確認もできていません。</p><section><h2>Research Presence ≠ Empirical Evidence ≠ Truth</h2><p>書誌データ取得　/　${link('https://openalex.org','OpenAlex')}　1988–2026年12月29日。英語、学術誌、article / review、非撤回。8経路・延べ2,164件をID、同年同題で整理し1,094件。2026年は暫定。</p><p>題名中心の Strict 101件、原典・文脈込みの Balanced 324件、言及候補まで広げた Broad 408件。機械的な候補判定と個別確認を併用。主標本で抄録なし31、DOIなし6。所属や名寄せの欠落もある。</p><p>共通文献はRawで双方に1、Fractionalで0.5ずつ。構成比は配分後合計で割る。伸びは直近3年平均÷直前3年平均−1。2026年と分母0は欠測。引用は取得時点のDB値。受取年系列には欠落と刊行前の行があり、図では使用しない。</p><p>図は独自作成。電極数は原著図説明、他の結果表は定性的要約。波形の再解析は行っていません。</p></section>${go('history','主要原典を年順に読む')}`}
-function about(){return title('Where Great Ideas Clash.','学問を遊び直す。','戦うのは予測。実験の前に自分で考え、結果を見て、まだ言えないことを探す。')+go('overview','TB-001')}
-function news(){return title('What’s New','更新情報')+tag("Theory Battle v1.0.0　/　TB-001")+"<p>年代を再生し、実験を予想して、証拠を手に自分の見方を更新できるようになりました。</p>"+intro(20)}
+function about(){
+ return title('About Theory Battle　 /　 KENICHI AOKI','学問を遊び直す。','Where Great Ideas Clash.　Fun is All You Need.')+
+ '<p>顔が消えるときの脳の反応と、銀河の端を回る星の速度。分野が違っても、理論が違えば、同じ場所に目を向けても見えるはずのものが違う。ラウンドで自分の予想を選び、証拠と照らし合わせよう。</p>'+
+ '<h2>Research Presence ≠ Empirical Evidence ≠ Truth</h2><p>研究活動の規模、実証的な根拠、理論の妥当性を区別します。意識研究の書誌集計以外の5分野では、論争を動かした出来事をたどります。年表の項目数は支持率を表しません。</p><p>原典とモデルの限界は各対決の資料欄へ。予想やメモはページ内でのみ扱い、外部送信しません。再読み込みで消去されます。</p>'+go('arena','対決を選ぶ')
+}
+function news(){
+ return title('What’s New','更新情報')+tag(D.arena.date+'　/　v2.0.0')+
+ `<h2>Theory Battle v2.0を公開</h2><p>意識研究に加え、宇宙物理学、生命の起源、言語学、統計学、地球科学の5件を追加。全${battles.length}件、${total('rounds')}ラウンド、${total('visualizations')}種類の可視化、${total('labs')}種類のInteractive Labを収録しました。</p>`+
+ battles.filter(c=>c.id!=='TB-001').map(c=>`<p><a href="${c.route}">${c.id}　${c.ja} →</a></p>`).join('')+
+ '<section>'+tag(D.arena.first+'　/　Theory Battle v1.0.0　/　TB-001')+'<h2>意識研究の対決を公開</h2><p>年代を再生し、実験を予想して、証拠を手に自分の見方を更新できるようになりました。</p>'+intro(20)+go('overview','TB-001')+'</section>'
+}
 function ref(k){let a=D.src[k];return link(a.url,k+' '+(a.year||''))}
 function intro(n){
  let a=D.copy[n-1]

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "TB-007-S01",
+    "by": "Gilbert 1986",
+    "title": "The RNA world",
+    "doi": "10.1038/319618a0",
+    "url": "https://doi.org/10.1038/319618a0",
+    "verification": "歴史的書誌・本文未確認",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S02",
+    "by": "Kruger et al. 1982",
+    "title": "自己スプライシング RNA",
+    "doi": "10.1016/0092-8674(82)90414-7",
+    "url": "https://doi.org/10.1016/0092-8674(82)90414-7",
+    "verification": "書誌・研究要旨",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S03",
+    "by": "Wächtershäuser 1988",
+    "title": "表面代謝と鉄硫黄世界",
+    "doi": "10.1128/mr.52.4.452-484.1988",
+    "url": "https://doi.org/10.1128/mr.52.4.452-484.1988",
+    "verification": "書誌",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S04",
+    "by": "Hordijk & Steel 2004",
+    "title": "自己触媒集合の検出",
+    "doi": "10.1016/j.jtbi.2003.11.020",
+    "url": "https://doi.org/10.1016/j.jtbi.2003.11.020",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S05",
+    "by": "Adamala & Szostak 2013",
+    "title": "膜内部の非酵素的 RNA 合成",
+    "doi": "10.1126/science.1241888",
+    "url": "https://doi.org/10.1126/science.1241888",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S06",
+    "by": "Muchowska et al. 2019",
+    "title": "鉄と代謝前駆体",
+    "doi": "10.1038/s41586-019-1151-1",
+    "url": "https://doi.org/10.1038/s41586-019-1151-1",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S07",
+    "by": "Gianni et al. 2026",
+    "title": "小さなポリメラーゼリボザイム",
+    "doi": "10.1126/science.adt2760",
+    "url": "https://doi.org/10.1126/science.adt2760",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S08",
+    "by": "Martin et al. 2008",
+    "title": "熱水噴出孔と生命起源",
+    "doi": "10.1038/nrmicro1991",
+    "url": "https://doi.org/10.1038/nrmicro1991",
+    "verification": "レビュー抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S09",
+    "by": "Patel et al. 2015",
+    "title": "RNA・タンパク質・脂質の前駆体",
+    "doi": "10.1038/nchem.2202",
+    "url": "https://doi.org/10.1038/nchem.2202",
+    "verification": "書誌・研究要旨",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S10",
+    "by": "Helmbrecht et al. 2025",
+    "title": "初期地球を模した地球化学と代謝",
+    "doi": "10.1038/s41559-025-02676-w",
+    "url": "https://doi.org/10.1038/s41559-025-02676-w",
+    "verification": "書誌・抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-007-S11",
+    "by": "Zhu & Szostak 2009",
+    "title": "モデル原始細胞の成長と分裂",
+    "doi": "10.1021/ja900919c",
+    "url": "https://doi.org/10.1021/ja900919c",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  }
+]

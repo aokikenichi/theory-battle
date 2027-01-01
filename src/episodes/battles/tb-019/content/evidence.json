@@ -1,0 +1,162 @@
+[
+  {
+    "id": "TB-019-E01",
+    "round": "TB-019-R01",
+    "theory": [
+      "TB-019-T01"
+    ],
+    "claimId": "TB-019-C01",
+    "claim": "公平でも上側の偶然がある",
+    "argument": "8,9,10回の確率を足す",
+    "condition": "独立・固定10回・θ=0.5",
+    "result": "(45+10+1)/1024 = 0.0546875。",
+    "status": "数学的帰結",
+    "interpretation": "片側5%では棄却しない。",
+    "limit": "事後に方向を選べない。両側なら値が変わる。",
+    "dataset": "TB-019-COIN",
+    "sources": [
+      "TB-019-S03",
+      "TB-019-S08"
+    ]
+  },
+  {
+    "id": "TB-019-E02",
+    "round": "TB-019-R01",
+    "theory": [
+      "TB-019-T01",
+      "TB-019-T02"
+    ],
+    "claimId": "TB-019-C02",
+    "claim": "尤度の山は同じ",
+    "argument": "θ⁸(1−θ)²を最大化",
+    "condition": "同じ10回",
+    "result": "最尤値0.8。一様事前で事後最頻値も0.8。",
+    "status": "一致",
+    "interpretation": "尤度は両方の道具。",
+    "limit": "事後平均とは異なる。",
+    "dataset": "TB-019-COIN",
+    "sources": [
+      "TB-019-S02",
+      "TB-019-S09"
+    ]
+  },
+  {
+    "id": "TB-019-E03",
+    "round": "TB-019-R02",
+    "theory": [
+      "TB-019-T02"
+    ],
+    "claimId": "TB-019-C03",
+    "claim": "観測後の不確実性を測る",
+    "argument": "Beta(9,3) の右半分を積分",
+    "condition": "一様事前・同じ10回",
+    "result": "P(θ>0.5∣x) ≈ 0.9673。",
+    "status": "数学的帰結",
+    "interpretation": "小さな p 値とは条件が逆。",
+    "limit": "連続事前では一点に確率質量がない。",
+    "dataset": "TB-019-COIN",
+    "sources": [
+      "TB-019-S09"
+    ]
+  },
+  {
+    "id": "TB-019-E04",
+    "round": "TB-019-R02",
+    "theory": [
+      "TB-019-T02"
+    ],
+    "claimId": "TB-019-C04",
+    "claim": "事前の重みが残る",
+    "argument": "Beta(10,10) に替える",
+    "condition": "同じ10回",
+    "result": "事後平均が9/12から18/30へ動く。",
+    "status": "仮定依存",
+    "interpretation": "弱い情報下ほど事前が効く。",
+    "limit": "どちらが適切かは設計次第。",
+    "dataset": "TB-019-COIN",
+    "sources": [
+      "TB-019-S09",
+      "TB-019-S10"
+    ]
+  },
+  {
+    "id": "TB-019-E05",
+    "round": "TB-019-R03",
+    "theory": [
+      "TB-019-T01"
+    ],
+    "claimId": "TB-019-C05",
+    "claim": "信頼区間は標本で動く",
+    "argument": "Wilson のスコア区間を反転",
+    "condition": "真値0.5・10回",
+    "result": "2〜8回で含み、1002/1024 ≈ 97.85%。",
+    "status": "反例",
+    "interpretation": "離散性と近似のため名目と違う。",
+    "limit": "正確法など他の手続きには拡張できない。",
+    "dataset": "TB-019-ENUM",
+    "sources": [
+      "TB-019-S04",
+      "TB-019-S05",
+      "TB-019-S06"
+    ]
+  },
+  {
+    "id": "TB-019-E06",
+    "round": "TB-019-R03",
+    "theory": [
+      "TB-019-T02"
+    ],
+    "claimId": "TB-019-C06",
+    "claim": "信用区間は確率質量を固定",
+    "argument": "両端から2.5%ずつ除く",
+    "condition": "8回・一様事前",
+    "result": "等裾区間は約[0.482, 0.940]。",
+    "status": "数学的帰結",
+    "interpretation": "この区間に事後確率95%を置く。",
+    "limit": "固定θに対する一律の被覆保証はない。",
+    "dataset": "TB-019-COIN",
+    "sources": [
+      "TB-019-S06",
+      "TB-019-S09"
+    ]
+  },
+  {
+    "id": "TB-019-E07",
+    "round": "TB-019-R04",
+    "theory": [
+      "TB-019-T02"
+    ],
+    "claimId": "TB-019-C07",
+    "claim": "モデルの予測力を比べる",
+    "argument": "H₁ と H₀ の周辺尤度の比",
+    "condition": "H₁ は一様・H₀ は点",
+    "result": "BF₁₀ = (1/11)/(45/1024) ≈ 2.07。",
+    "status": "仮定依存",
+    "interpretation": "事前オッズ1なら H₁ の事後確率は約67%。",
+    "limit": "方向の確率96.7%とは別のモデル。",
+    "dataset": "TB-019-COIN",
+    "sources": [
+      "TB-019-S07"
+    ]
+  },
+  {
+    "id": "TB-019-E08",
+    "round": "TB-019-R04",
+    "theory": [
+      "TB-019-T02"
+    ],
+    "claimId": "TB-019-C08",
+    "claim": "最小期待損失で選ぶ",
+    "argument": "交換なら3P(H₀)、維持ならP(H₁)",
+    "condition": "設問の損失に限定",
+    "result": "約0.98 対 0.67。維持の方が小さい。",
+    "status": "意思決定",
+    "interpretation": "データと損失の両方が必要。",
+    "limit": "費用を1.5に下げれば逆転。",
+    "dataset": "TB-019-COIN",
+    "sources": [
+      "TB-019-S07",
+      "TB-019-S09"
+    ]
+  }
+]

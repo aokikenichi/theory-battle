@@ -1,0 +1,160 @@
+[
+  {
+    "id": "TB-002-E01",
+    "round": "TB-002-R01",
+    "theory": [
+      "TB-002-T01",
+      "TB-002-T02"
+    ],
+    "claimId": "TB-002-C01",
+    "claim": "観測には余分な加速度が必要",
+    "argument": "星とガスの速度寄与を二乗で合成",
+    "condition": "NGC2403・20.87 kpc・円盤質量光度比0.5",
+    "result": "観測134.00 ± 3.12 km/s。バリオンだけなら約51.4 km/s。",
+    "status": "再計算",
+    "interpretation": "両案が説明すべき差がある。",
+    "limit": "星の質量光度比・距離を固定した。",
+    "dataset": "TB-002-SPARC",
+    "sources": [
+      "TB-002-S03",
+      "TB-002-S10"
+    ]
+  },
+  {
+    "id": "TB-002-E02",
+    "round": "TB-002-R01",
+    "theory": [
+      "TB-002-T02"
+    ],
+    "claimId": "TB-002-C02",
+    "claim": "低加速度で速度が一定に近づく",
+    "argument": "遠方で v⁴ ≈ GMa₀",
+    "condition": "孤立・有限質量・深い MOND",
+    "result": "ガスに富む銀河で質量と速度の関係が予測と整合。",
+    "status": "整合",
+    "interpretation": "バリオン版 Tully–Fisher 則の傾きと規格化を結ぶ。",
+    "limit": "漸近速度に達したかに依存する。",
+    "dataset": "TB-002-GAS",
+    "sources": [
+      "TB-002-S02",
+      "TB-002-S12"
+    ]
+  },
+  {
+    "id": "TB-002-E03",
+    "round": "TB-002-R02",
+    "theory": [
+      "TB-002-T02"
+    ],
+    "claimId": "TB-002-C03",
+    "claim": "加速度は密接に対応する",
+    "argument": "観測とバリオンの加速度を比べる",
+    "condition": "153銀河・2,693点",
+    "result": "共通の狭い関係を報告。",
+    "status": "整合",
+    "interpretation": "予測の動機となる規則性。",
+    "limit": "各半径は独立の銀河ではない。",
+    "dataset": "TB-002-SPARC",
+    "sources": [
+      "TB-002-S04"
+    ]
+  },
+  {
+    "id": "TB-002-E04",
+    "round": "TB-002-R02",
+    "theory": [
+      "TB-002-T01"
+    ],
+    "claimId": "TB-002-C04",
+    "claim": "銀河形成からも相関が生じる",
+    "argument": "模擬銀河を同じ軸で比較",
+    "condition": "CDM 流体シミュレーション",
+    "result": "計算でも質量のずれと加速度が相関。",
+    "status": "併存",
+    "interpretation": "関係の存在だけでは原因は一意に決まらない。",
+    "limit": "散布や形の細部は別の検査。",
+    "dataset": "TB-002-SIM",
+    "sources": [
+      "TB-002-S09"
+    ]
+  },
+  {
+    "id": "TB-002-E05",
+    "round": "TB-002-R03",
+    "theory": [
+      "TB-002-T01"
+    ],
+    "claimId": "TB-002-C05",
+    "claim": "主な重力源はガスと分離する",
+    "argument": "レンズとX線のピークを照合",
+    "condition": "1E 0657−558",
+    "result": "Clowe らは総質量とバリオンのピークのずれを8σと報告。",
+    "status": "支持",
+    "interpretation": "衝突しにくい質量と整合する。",
+    "limit": "粒子種までは分からない。",
+    "dataset": "TB-002-BULLET",
+    "sources": [
+      "TB-002-S05"
+    ]
+  },
+  {
+    "id": "TB-002-E06",
+    "round": "TB-002-R03",
+    "theory": [
+      "TB-002-T02"
+    ],
+    "claimId": "TB-002-C06",
+    "claim": "観測バリオンだけで説明できるか",
+    "argument": "ガス優勢の質量分布と比較",
+    "condition": "同じ衝突系",
+    "result": "レンズの山は高温ガスからずれた。",
+    "status": "難題",
+    "interpretation": "単純な修正だけでは扱いにくい。",
+    "limit": "同一観測。相対論的拡張すべての棄却ではない。",
+    "dataset": "TB-002-BULLET",
+    "sources": [
+      "TB-002-S05",
+      "TB-002-S07"
+    ]
+  },
+  {
+    "id": "TB-002-E07",
+    "round": "TB-002-R04",
+    "theory": [
+      "TB-002-T01"
+    ],
+    "claimId": "TB-002-C07",
+    "claim": "宇宙初期にも冷たい成分が必要",
+    "argument": "音響ピークを同時に適合",
+    "condition": "平坦な基本ΛCDM・Planck 合同解析",
+    "result": "Ωch² = 0.120 ± 0.001、Ωbh² = 0.0224 ± 0.0001。",
+    "status": "モデル依存",
+    "interpretation": "物理密度の推定は別々。追加の場で線形スペクトルを模す提案もある。",
+    "limit": "特定の背景モデルに条件づく。",
+    "dataset": "TB-002-CMB",
+    "sources": [
+      "TB-002-S06",
+      "TB-002-S07"
+    ]
+  },
+  {
+    "id": "TB-002-E08",
+    "round": "TB-002-R04",
+    "theory": [
+      "TB-002-T01"
+    ],
+    "claimId": "TB-002-C08",
+    "claim": "WIMP が原子核に散乱する",
+    "argument": "背景を超す事象を探す",
+    "condition": "LZ・2025年公表の280日・4.2 t年の解析",
+    "result": "この解析で有意な超過はなく上限を更新。",
+    "status": "制約",
+    "interpretation": "探索した相互作用の候補空間を狭める。",
+    "limit": "暗黒物質一般の不在を意味しない。 2026年の別解析の単一事象は論争史を参照。",
+    "dataset": "TB-002-LZ",
+    "sources": [
+      "TB-002-S08",
+      "TB-002-S14"
+    ]
+  }
+]

@@ -4,7 +4,22 @@
 
 [サイトを開く](https://aokikenichi.github.io/theory-battle/) · [研究勢力](https://aokikenichi.github.io/theory-battle/#power) · [実験を予想する](https://aokikenichi.github.io/theory-battle/#rounds)
 
-![意識はどのように生まれるのか？ GNWT vs. IIT](docs/assets/cover.png)
+![Theory Battle](docs/assets/arena.jpg)
+
+## v2.0.0　Battle Arena
+
+[6分野の対決を選ぶ](https://aokikenichi.github.io/theory-battle/#arena)。23ラウンド、67可視化、21 Interactive Labs。Evidence 90件は条件・解釈を含む記録で、独立研究数を意味しない。未制作の候補20件はArena末尾に掲載。
+
+|ID|問い|ラウンド / 図 / Lab|
+|---|---|---|
+|TB-001|[意識はどのように生まれるのか？](https://aokikenichi.github.io/theory-battle/#overview)|3 / 14 / 5|
+|TB-002|[消えた重力の行方](https://aokikenichi.github.io/theory-battle/battles/tb-002/)|4 / 11 / 3|
+|TB-007|[最初の生命、最初の一手](https://aokikenichi.github.io/theory-battle/battles/tb-007/)|4 / 10 / 3|
+|TB-011|[文法はどこから来る？](https://aokikenichi.github.io/theory-battle/battles/tb-011/)|4 / 11 / 3|
+|TB-019|[確率は何を語るのか](https://aokikenichi.github.io/theory-battle/battles/tb-019/)|4 / 12 / 4|
+|TB-023|[恐竜を滅ぼしたのは？](https://aokikenichi.github.io/theory-battle/battles/tb-023/)|4 / 9 / 3|
+
+**Research Presence ≠ Empirical Evidence ≠ Truth**。新規5件の論争史は選択した節目を示す。研究勢力や支持率に読み替えない。
 
 ## TB-001　Where Does Consciousness Happen?
 
@@ -30,7 +45,7 @@ python3 -m http.server 8000 --bind 127.0.0.1 --directory docs
 
 ## 生成と検証
 
-Python 3.12、Node.js 22 で確認。通常の生成は Python 標準ライブラリのみ。テストはリポジトリ直下で実行する。
+Python 3.12、Node.js 24 で確認。通常の生成は Python 標準ライブラリのみ。テストはリポジトリ直下で実行する。
 
 ```sh
 python3 -m venv .venv
@@ -38,16 +53,19 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m playwright install --only-shell chromium webkit
 python scripts/build.py
+python scripts/share.py  # 表紙・タイトルを変更した場合のみ
 node tests/numerical.js
+python tests/episodes.py
 python tests/markup.py
 python tests/release.py
 python tests/browser.py chromium webkit
 python tests/acceptance.py
+python tests/arena.py
 ```
 
-- docs/ の HTML・CSS・JS・OGP が配信対象。docs/assets/ は直接編集する。docs/index.html と docs/data/battle.js は自動生成。
-- src/ は編集用の公開可能なデータ、scripts/ は生成処理、tests/ は基準値・検証、documentation/ は仕様と運用。生成される単独HTMLと validation/ は配信対象外。
-- [データ辞書](documentation/data_dictionary.md)・[更新](documentation/maintenance.md)・[公開](documentation/deployment.md)・[次の対決](TB_Phase2_Handoff.md)。初版で遊べるのは TB-001 のみ。他25件は順未定の候補。
+- docs/ の HTML・CSS・JS・OGP が配信対象。初版のJS・CSSは docs/assets/ で編集。docs/index.html、docs/data/battle.js、sitemap.xml と新規5件のHTML・表紙はビルドで生成。共有画像は生成済み。
+- src/ は編集用の公開可能なデータ、scripts/ は生成処理、tests/ は基準値・検証、documentation/ は仕様と運用。ローカルプレビューと validation/ は配信対象外。
+- [データ辞書](documentation/data_dictionary.md)・[更新](documentation/maintenance.md)・[公開](documentation/deployment.md)・[新規5件のデータ](src/episodes/reports/data_dictionary.md)・[Phase 3 引き継ぎ](TB_Phase3_Handoff.md)。
 - [第三者の権利](THIRD_PARTY_NOTICES.md)。独自コード、編集文、独自図を一括してオープンソース化する許諾は設定していない。
 
 Theory Battle is a Japanese interactive account of scientific disagreements. Predict an experimental outcome before seeing what researchers observed.

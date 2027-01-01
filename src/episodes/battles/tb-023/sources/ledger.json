@@ -1,0 +1,132 @@
+[
+  {
+    "id": "TB-023-S01",
+    "by": "Alvarez et al. 1980",
+    "title": "地球外起源説と境界の Ir",
+    "doi": "10.1126/science.208.4448.1095",
+    "url": "https://doi.org/10.1126/science.208.4448.1095",
+    "verification": "抄録・3地点",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S02",
+    "by": "Schulte et al. 2010",
+    "title": "Chicxulub と K–Pg 大量絶滅",
+    "doi": "10.1126/science.1177265",
+    "url": "https://doi.org/10.1126/science.1177265",
+    "verification": "総説・地質証拠",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S03",
+    "by": "Renne et al. 2013",
+    "title": "境界付近の年代測定",
+    "doi": "10.1126/science.1230492",
+    "url": "https://doi.org/10.1126/science.1230492",
+    "verification": "本文 IrZ・Beloc、図2–3関連、抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S04",
+    "by": "Sprain et al. 2019",
+    "title": "デカンの噴出テンポ",
+    "doi": "10.1126/science.aav1446",
+    "url": "https://doi.org/10.1126/science.aav1446",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S05",
+    "by": "Schoene et al. 2019",
+    "title": "ジルコン U–Pb 年代",
+    "doi": "10.1126/science.aau2422",
+    "url": "https://doi.org/10.1126/science.aau2422",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S06",
+    "by": "Henehan et al. 2019",
+    "title": "衝突後の海洋酸性化",
+    "doi": "10.1073/pnas.1905989116",
+    "url": "https://doi.org/10.1073/pnas.1905989116",
+    "verification": "本文・図1–2",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S07",
+    "by": "Hull et al. 2020",
+    "title": "衝突と火山活動に伴う炭素循環",
+    "doi": "10.1126/science.aay5055",
+    "url": "https://doi.org/10.1126/science.aay5055",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S08",
+    "by": "Chiarenza et al. 2020",
+    "title": "気候と恐竜生息適地のモデル",
+    "doi": "10.1073/pnas.2006087117",
+    "url": "https://doi.org/10.1073/pnas.2006087117",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S09",
+    "by": "O’Connor et al. 2024",
+    "title": "境界前の一過性寒冷化",
+    "doi": "10.1126/sciadv.ado5478",
+    "url": "https://doi.org/10.1126/sciadv.ado5478",
+    "verification": "抄録・褐炭2地点",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S10",
+    "by": "Dean et al. 2025",
+    "title": "北米の恐竜化石記録の構造",
+    "doi": "10.1016/j.cub.2025.03.025",
+    "url": "https://doi.org/10.1016/j.cub.2025.03.025",
+    "verification": "要点・抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S11",
+    "by": "Kaiho et al. 2026",
+    "title": "境界付近の水銀の二つのピーク",
+    "doi": "10.1016/j.palaeo.2026.113831",
+    "url": "https://doi.org/10.1016/j.palaeo.2026.113831",
+    "verification": "要点・抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S12",
+    "by": "PBDB 2026取得",
+    "title": "T. rex • occurrence 抽出20行",
+    "doi": null,
+    "url": "https://paleobiodb.org/data1.2/occs/list.csv?base_name=Tyrannosaurus+rex&show=coords&limit=20",
+    "verification": "API実取得・CC0、座標不収録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-023-S13",
+    "by": "Natural Earth 2026取得",
+    "title": "1:110m Land",
+    "doi": null,
+    "url": "https://www.naturalearthdata.com/downloads/110m-physical-vectors/110m-land/",
+    "verification": "GeoJSON・パブリックドメイン",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  }
+]

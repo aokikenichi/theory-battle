@@ -1,0 +1,27 @@
+source,field,value,unit,scope
+TB-002-S03,NGC2403 outer radius,20.87,kpc,Rotmod
+TB-002-S03,NGC2403 outer velocity,134,km/s,errV 3.12 km/s
+TB-002-S04,RAR galaxies,153,galaxies,published analysis
+TB-002-S04,RAR points,2693,radii,correlated within galaxies
+TB-002-S05,peak offset,8,sigma,author estimate
+TB-002-S06,Omega_c h^2,0.120,dimensionless,plus-minus 0.001
+TB-002-S06,Omega_b h^2,0.0224,dimensionless,plus-minus 0.0001
+TB-002-S08,LZ exposure,4.2,tonne-year,280 live days
+TB-007-S06,intermediates,9,types,out of 11
+TB-007-S07,QT45,45,nt,reported motif size
+TB-007-S07,yield,0.2,percent,approximate separate assays
+TB-011-S01,sample size,30,children,Exp 1 age 3-5
+TB-011-S02,age,8,months,artificial language
+TB-011-S02,exposure,2,minutes,artificial language
+TB-011-S03,studies,4,studies,English 2-3 year olds
+TB-011-S12,catalogue population,3,children,English naturalistic recordings only metadata
+TB-023-S01,Ir Italy,30,times background,approximate
+TB-023-S01,Ir Denmark,160,times background,approximate
+TB-023-S01,Ir New Zealand,20,times background,approximate
+TB-023-S03,IrZ,66.043,Ma,analytical 0.011 with systematics 0.043
+TB-023-S03,Beloc pooled,66.038,Ma,analytical 0.025 with systematics 0.049
+TB-023-S04,volume after boundary,75,percent,approximate
+TB-023-S05,high volume periods,4,periods,U-Pb model
+TB-023-S09,cooling time,-30,kyr relative to boundary,approximate
+TB-023-S09,cooling magnitude,5,deg C,approximate western USA
+TB-023-S11,Hg peaks,2,peaks,Haiti and Spain

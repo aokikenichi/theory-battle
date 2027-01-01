@@ -1,0 +1,162 @@
+[
+  {
+    "id": "TB-011-E01",
+    "round": "TB-011-R01",
+    "theory": [
+      "TB-011-T01"
+    ],
+    "claimId": "TB-011-C01",
+    "claim": "主節を選ぶ",
+    "argument": "関係節内を飛ばす",
+    "condition": "英語3〜5歳30人・実験1",
+    "result": "初期研究では対象の構造依存性違反が観察されなかった。例文の正解は Can the cat that is sleeping swim?。",
+    "status": "整合",
+    "interpretation": "単純な左端規則には不利。",
+    "limit": "例文は編集部作。全応答が文法的という意味ではない。",
+    "dataset": "TB-011-CN",
+    "sources": [
+      "TB-011-S01"
+    ]
+  },
+  {
+    "id": "TB-011-E02",
+    "round": "TB-011-R01",
+    "theory": [
+      "TB-011-T01",
+      "TB-011-T02"
+    ],
+    "claimId": "TB-011-C02",
+    "claim": "違反は絶対にないか",
+    "argument": "別の誘発条件を用意",
+    "condition": "後続の2研究",
+    "result": "構造に反する誤りも時折生じ、助動詞の重複にも偏り。",
+    "status": "再検討",
+    "interpretation": "強い禁止と頻度の役割を分ける。",
+    "limit": "発話時の失敗を文法の欠如と断定できない。",
+    "dataset": "TB-011-AMP",
+    "sources": [
+      "TB-011-S04"
+    ]
+  },
+  {
+    "id": "TB-011-E03",
+    "round": "TB-011-R02",
+    "theory": [
+      "TB-011-T02"
+    ],
+    "claimId": "TB-011-C03",
+    "claim": "音の分布を学べる",
+    "argument": "人工語と他の並びを聞き分ける",
+    "condition": "8か月児・約2分の提示",
+    "result": "テスト時に聴取反応の差を報告。",
+    "status": "支持",
+    "interpretation": "統計的情報の利用が可能。",
+    "limit": "語彙の意味や統語の学習は未測定。",
+    "dataset": "TB-011-SAF",
+    "sources": [
+      "TB-011-S02"
+    ]
+  },
+  {
+    "id": "TB-011-E04",
+    "round": "TB-011-R02",
+    "theory": [
+      "TB-011-T01",
+      "TB-011-T02"
+    ],
+    "claimId": "TB-011-C04",
+    "claim": "入力例が少ないか",
+    "argument": "言語環境を観察する",
+    "condition": "Brown・米国英語・3名、全体で1歳6か月〜5歳1か月",
+    "result": "縦断資料の観察範囲は子どもごとに異なる。",
+    "status": "資料の範囲",
+    "interpretation": "記録にない文も生活の中で聞き得る。",
+    "limit": "公開目録のみ。頻度を再集計していない。",
+    "dataset": "TB-011-CHILDES",
+    "sources": [
+      "TB-011-S07",
+      "TB-011-S11",
+      "TB-011-S12",
+      "TB-011-S13"
+    ]
+  },
+  {
+    "id": "TB-011-E05",
+    "round": "TB-011-R03",
+    "theory": [
+      "TB-011-T02"
+    ],
+    "claimId": "TB-011-C05",
+    "claim": "一般化の時期は型による",
+    "argument": "新奇動詞で語順と活用を比較",
+    "condition": "英語2〜3歳・4研究",
+    "result": "低年齢群で進行形の生産性が規則過去形に先行。語順にも年齢差。",
+    "status": "整合",
+    "interpretation": "項目ごとに発達の差があり得る。",
+    "limit": "課題理解や記憶の影響が残る。",
+    "dataset": "TB-011-AT",
+    "sources": [
+      "TB-011-S03"
+    ]
+  },
+  {
+    "id": "TB-011-E06",
+    "round": "TB-011-R03",
+    "theory": [
+      "TB-011-T01",
+      "TB-011-T02"
+    ],
+    "claimId": "TB-011-C06",
+    "claim": "同じ表層規則が普遍か",
+    "argument": "語順・形態を言語間で照合",
+    "condition": "類型論的検討",
+    "result": "言語の構造に広い多様性が報告された。",
+    "status": "適用域",
+    "interpretation": "英語のテストをそのまま移せない。",
+    "limit": "抽象的な共通制約までは排除しない。",
+    "dataset": "TB-011-TYPO",
+    "sources": [
+      "TB-011-S06"
+    ]
+  },
+  {
+    "id": "TB-011-E07",
+    "round": "TB-011-R04",
+    "theory": [
+      "TB-011-T01",
+      "TB-011-T02"
+    ],
+    "claimId": "TB-011-C07",
+    "claim": "帰納バイアスは効く",
+    "argument": "学習器の構造を変える",
+    "condition": "人工的な疑問文変換など",
+    "result": "構造に沿う汎化の安定性がアーキテクチャに依存。",
+    "status": "モデル内",
+    "interpretation": "経験と制約を同じ設計で試せる。",
+    "limit": "人間の機構の同定ではない。",
+    "dataset": "TB-011-MCC",
+    "sources": [
+      "TB-011-S05"
+    ]
+  },
+  {
+    "id": "TB-011-E08",
+    "round": "TB-011-R04",
+    "theory": [
+      "TB-011-T01",
+      "TB-011-T02"
+    ],
+    "claimId": "TB-011-C08",
+    "claim": "内部表現の改善が転移するか",
+    "argument": "結合と置換に関する補助目標を比較",
+    "condition": "BabyLM の限定入力",
+    "result": "内部の整列が強くても下流課題の改善は乱数種で変化。",
+    "status": "混合",
+    "interpretation": "評価課題を分ける必要。",
+    "limit": "乳児の生得性を検査した研究ではない。",
+    "dataset": "TB-011-YANG",
+    "sources": [
+      "TB-011-S10"
+    ]
+  }
+]

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "TB-023-E01",
+    "round": "TB-023-R01",
+    "theory": [
+      "TB-023-T01"
+    ],
+    "claimId": "TB-023-C01",
+    "claim": "広い範囲に共通の異常",
+    "argument": "背景に対する Ir 濃度を比較",
+    "condition": "イタリア・デンマーク・ニュージーランド",
+    "result": "それぞれ約30・160・20倍。",
+    "status": "歴史的証拠",
+    "interpretation": "広域への供給を考える契機。",
+    "limit": "Ir だけで経路は一意に決まらない。",
+    "dataset": "TB-023-IR",
+    "sources": [
+      "TB-023-S01"
+    ]
+  },
+  {
+    "id": "TB-023-E02",
+    "round": "TB-023-R01",
+    "theory": [
+      "TB-023-T01"
+    ],
+    "claimId": "TB-023-C02",
+    "claim": "大規模な衝突があった",
+    "argument": "高圧鉱物とクレーターを探す",
+    "condition": "境界噴出物とユカタン",
+    "result": "衝撃石英、チクシュルーブ構造、噴出物が対応。",
+    "status": "強い支持",
+    "interpretation": "衝突説に独自の物理的証拠。",
+    "limit": "死因の内訳までは測れない。",
+    "dataset": "TB-023-REVIEW",
+    "sources": [
+      "TB-023-S02",
+      "TB-023-S13"
+    ]
+  },
+  {
+    "id": "TB-023-E03",
+    "round": "TB-023-R02",
+    "theory": [
+      "TB-023-T01"
+    ],
+    "claimId": "TB-023-C03",
+    "claim": "衝突は境界に近い",
+    "argument": "同じ較正で年代差を比べる",
+    "condition": "Beloc と IrZ、⁴⁰Ar/³⁹Ar",
+    "result": "差は5 ± 27千年。",
+    "status": "整合",
+    "interpretation": "30万年先行する描像に不利。",
+    "limit": "同じ日に起きたという分解能はない。",
+    "dataset": "TB-023-AGE",
+    "sources": [
+      "TB-023-S03"
+    ]
+  },
+  {
+    "id": "TB-023-E04",
+    "round": "TB-023-R02",
+    "theory": [
+      "TB-023-T02",
+      "TB-023-T03"
+    ],
+    "claimId": "TB-023-C04",
+    "claim": "火山活動は境界をまたぐ",
+    "argument": "年代を溶岩量に対応させる",
+    "condition": "Ar–Ar と U–Pb の別解析",
+    "result": "前者は体積の約75%が境界後と推定。後者は境界前を含む4回の高噴出期を推定。",
+    "status": "モデル依存",
+    "interpretation": "量とピークの時期は別の問い。",
+    "limit": "同一火成区。ガス放出の時期は未決。",
+    "dataset": "TB-023-DECCAN",
+    "sources": [
+      "TB-023-S04",
+      "TB-023-S05"
+    ]
+  },
+  {
+    "id": "TB-023-E05",
+    "round": "TB-023-R03",
+    "theory": [
+      "TB-023-T02"
+    ],
+    "claimId": "TB-023-C05",
+    "claim": "寒冷化が境界まで続くか",
+    "argument": "陸上温度の代理指標を追う",
+    "condition": "米西部の褐炭2記録",
+    "result": "約3万年前からの一過性の約5°Cの低下後、境界前に回復。",
+    "status": "単独主因に難題",
+    "interpretation": "著者は火山性硫黄の効果と解釈。",
+    "limit": "地域記録で世界を代表しない。",
+    "dataset": "TB-023-LIGNITE",
+    "sources": [
+      "TB-023-S09"
+    ]
+  },
+  {
+    "id": "TB-023-E06",
+    "round": "TB-023-R03",
+    "theory": [
+      "TB-023-T01",
+      "TB-023-T03"
+    ],
+    "claimId": "TB-023-C06",
+    "claim": "海の急変が伴う",
+    "argument": "ホウ素同位体と炭素循環を比較",
+    "condition": "有孔虫の殻・海成層",
+    "result": "衝突後の急速な表層海洋酸性化を復元。",
+    "status": "整合",
+    "interpretation": "海洋の別の致死経路を示唆。",
+    "limit": "陸上動物への直接の測定ではない。",
+    "dataset": "TB-023-OCEAN",
+    "sources": [
+      "TB-023-S06",
+      "TB-023-S07"
+    ]
+  },
+  {
+    "id": "TB-023-E07",
+    "round": "TB-023-R04",
+    "theory": [
+      "TB-023-T01",
+      "TB-023-T03"
+    ],
+    "claimId": "TB-023-C07",
+    "claim": "発見確率が変わる",
+    "argument": "露頭・地表を考慮",
+    "condition": "北米白亜紀末",
+    "result": "終末に近づくほど検出確率が低下。",
+    "status": "交絡",
+    "interpretation": "最後の化石が絶滅に先行し得る。",
+    "limit": "全球の多様性が一定とも言えない。",
+    "dataset": "TB-023-DEAN",
+    "sources": [
+      "TB-023-S10",
+      "TB-023-S12"
+    ]
+  },
+  {
+    "id": "TB-023-E08",
+    "round": "TB-023-R04",
+    "theory": [
+      "TB-023-T01",
+      "TB-023-T02",
+      "TB-023-T03"
+    ],
+    "claimId": "TB-023-C08",
+    "claim": "環境変化の順序を識別できる",
+    "argument": "水銀と Ir などを同時に測る",
+    "condition": "ハイチ・スペイン",
+    "result": "二峰性。著者は前を火山活動、絶滅層に合う後を衝突と解釈。",
+    "status": "複数要因",
+    "interpretation": "供給源の区別が進む。",
+    "limit": "プランクトンの層準から恐竜の死因の比率は出せない。",
+    "dataset": "TB-023-HG",
+    "sources": [
+      "TB-023-S11"
+    ]
+  }
+]

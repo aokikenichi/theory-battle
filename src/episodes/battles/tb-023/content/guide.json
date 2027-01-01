@@ -1,0 +1,32 @@
+{
+  "notes": "年代は Renne らの較正で引用し、千年単位と百万年単位を区別。現代位置の地図は Natural Earth。PBDB の T. rex 先頭20件は有限の例示抽出で、全恐竜の種数推移には使えない。供給源と絶滅の影響を分ける。",
+  "types": [
+    "発見史・編集による段階開示",
+    "原著の推定値＋仮想のずれ",
+    "教育用の人工応答"
+  ],
+  "kinds": [
+    "現在位置の模式図と原著値",
+    "原著の年代推定",
+    "原著の要点を模式化",
+    "公開DBの抽出集計"
+  ],
+  "diagrams": [
+    [
+      "発見年",
+      "判断を記録",
+      "次の資料"
+    ],
+    [
+      "二つの年代",
+      "差と誤差の伝播",
+      "時間差"
+    ],
+    [
+      "遮蔽と温暖化",
+      "時間減衰",
+      "合成効果"
+    ]
+  ],
+  "credits": "<p><a href=\"https://paleobiodb.org/data1.2/occs/list.csv?base_name=Tyrannosaurus+rex&amp;show=coords&amp;limit=20\">Paleobiology Database</a>（2026-12-31、Tyrannosaurus rex、先頭20行）。年代区分、年代幅、出現と文献のIDのみ抽出し、独自集計。<a href=\"https://escholarship.org/content/qt9gg7n69f/qt9gg7n69f.pdf\">利用ガイド</a> §1.6.4、<a href=\"https://creativecommons.org/publicdomain/zero/1.0/\">CC0</a>。現代の陸地は <a href=\"https://www.naturalearthdata.com/about/terms-of-use/\">Natural Earth</a>（パブリックドメイン）を投影・簡略化。</p>"
+}

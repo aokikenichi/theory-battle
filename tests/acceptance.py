@@ -55,8 +55,8 @@ def check(browser,width):
  assert response.status==200
  checkroute('home')
  footer=p.locator('footer').inner_text()
- assert 'v1.0.0' in footer and '初版公開 2026-12-30' in footer
- assert p.locator('[property="og:image"]').get_attribute('content')==canonical+'assets/cover.png'
+ assert 'v2.0.0' in footer and 'Theory Battle Home' in footer
+ assert p.locator('[property="og:image"]').get_attribute('content')==canonical+'assets/arena.jpg'
  assert p.locator('[rel="canonical"]').get_attribute('href')==canonical
  perf=p.evaluate("""() => {let n=performance.getEntriesByType('navigation')[0], d=performance.getEntriesByType('resource').find(e=>e.name.includes('battle.js'));return {loadMs:n.loadEventEnd,domMs:n.domContentLoadedEventEnd,dataMs:d.duration,heapBytes:performance.memory?.usedJSHeapSize||null}}""")
  routes=p.evaluate('Object.keys(pages)')
@@ -67,8 +67,9 @@ def check(browser,width):
   assert p.evaluate("Array.from(document.querySelectorAll('a[target]')).every(e=>e.rel.includes('noopener')&&e.protocol==='https:')")
  assert len(routes)==15
  nav('arena')
- assert p.locator('main .rule').count()==26 and p.locator('main .rule a').count()==1
- click('main .rule a');checkroute('overview')
+ assert p.locator('main .rule').count()==20 and p.locator('main .rule a').count()==0
+ assert p.locator('.matches a').count()==6
+ click('.match[href="#overview"]');checkroute('overview')
  link('home')
  click('.hero a[href="#overview"]');checkroute('overview')
  link('tape');click('a[onclick^="pickLab(0"]');checkroute('lab')

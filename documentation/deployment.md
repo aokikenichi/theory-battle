@@ -1,9 +1,16 @@
-# GitHub Pages
+# GitHub Pages 公開手順
 
-配信元は aokikenichi/theory-battle の main ブランチ /docs。Actionsの独自定義なし。設定は Settings → Pages → Deploy from a branch → main → /docs → Save。HTTPSを利用する。SPA は #power 等のハッシュを使う。プロジェクト名を変更する場合は canonical、OGP、404、CITATION、テストのURLも変更する。
+既存の aokikenichi/theory-battle の main /docs を使用。HTTPS、.nojekyll、プロジェクトパス /theory-battle/ を維持。タグの上書きと強制更新は禁止。配信外のファイルも公開リポジトリで読める。
 
-1. README の生成・試験を完了し、git status と git diff --cached を確認。docs/ は tests/release.py の許可リストに限定する。ソースと保守資料も公開リポジトリに入るため同様に確認する。
-2. git fetch origin と git merge --ff-only origin/main で確認後、レビュー済み変更のみ通常の git push origin main で反映する。分岐時は停止して差分を確認する。強制更新しない。
-3. Pages デプロイの完了後、python tests/acceptance.py --live で HTTPS、全配信アセットのバイト一致、主要導線、404復帰を確認する。キャッシュが古い間は再確認する。初版の公開を確認した日だけを publication.txt と CITATION.cff に記録し、再生成・再配信・再試験する。
-4. 確認した main の SHA を対象に GitHub Releases → Draft a new release から未使用の vX.Y.Z を作成する。変更履歴と制約を明記する。既存タグは上書きしない。
-5. 不具合時は原因のコミットを git revert で打ち消す。直前の正常版との差を見て同じ検証を通し、通常のpushで戻す。公開版の確認後に修正版を別バージョンとして記録する。
+1. GitHub の最新 main と作業起点を照合。差があれば新しい変更を確認する。src/episodes/arena.json の date、CHANGELOG、CITATION の日付を公開日（JST）に揃える。publication.txt は初版の固定日。
+2. README の生成・試験をすべて実行。git diff、未追跡一覧、配信許可リスト、原典・許諾、画像を点検。docs だけでなく編集元、テスト、運用資料も一緒にコミット。ZIP、validation、ローカルプレビューや作業用の取得物は含めない。
+3. git fetch origin main --tags で再確認し、通常の git push origin main または GitHub の既存 HEAD を親とする fast-forward で反映する。Pages 設定を変えない。
+4. 配信後に以下を実行。キャッシュの古い間は確認を繰り返す。公開日が変わった場合は日付と生成物を更新して再確認。404復帰、ファイルのバイト一致、6件の主要操作、OGP、相互リンクを確認する。
+
+```sh
+python tests/acceptance.py --live
+python tests/arena.py --live
+```
+
+5. 合格した公開コミットに未使用のタグを作成。v2.0.0 なら git tag v2.0.0 <確認したSHA> と git push origin refs/tags/v2.0.0 を使用できる。接続先のタグ一覧で確認。個人サイトの最新 main を別途確認し、Theory Battle の Featured、Projects、最新5件のニュースだけを編集する。相互リンクと配信を検査。
+6. 問題発生時は原因コミットを git revert で打ち消し、同じ検証を通して通常更新する。告知と公開版の整合を確認。修正は新バージョンを使用する。

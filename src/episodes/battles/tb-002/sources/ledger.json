@@ -1,0 +1,152 @@
+[
+  {
+    "id": "TB-002-S01",
+    "by": "Rubin & Ford 1970",
+    "title": "M31 の分光回転曲線",
+    "doi": "10.1086/150317",
+    "url": "https://doi.org/10.1086/150317",
+    "verification": "書誌",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S02",
+    "by": "Milgrom 1983",
+    "title": "低加速度での力学の修正",
+    "doi": "10.1086/161130",
+    "url": "https://doi.org/10.1086/161130",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S03",
+    "by": "Lelli et al. 2016",
+    "title": "SPARC 質量モデル",
+    "doi": "10.3847/0004-6256/152/6/157",
+    "url": "https://doi.org/10.3847/0004-6256/152/6/157",
+    "verification": "Table 1・2／配布ファイル",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S04",
+    "by": "McGaugh et al. 2016",
+    "title": "Radial Acceleration Relation",
+    "doi": "10.1103/PhysRevLett.117.201101",
+    "url": "https://doi.org/10.1103/PhysRevLett.117.201101",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S05",
+    "by": "Clowe et al. 2006",
+    "title": "Bullet Cluster のレンズ質量",
+    "doi": "10.1086/508162",
+    "url": "https://doi.org/10.1086/508162",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S06",
+    "by": "Planck Collaboration 2020",
+    "title": "2018 results VI • Cosmological parameters",
+    "doi": "10.1051/0004-6361/201833910",
+    "url": "https://doi.org/10.1051/0004-6361/201833910",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S07",
+    "by": "Skordis & Złośnik 2021",
+    "title": "相対論的 MOND の一例",
+    "doi": "10.1103/PhysRevLett.127.161302",
+    "url": "https://doi.org/10.1103/PhysRevLett.127.161302",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S08",
+    "by": "Aalbers et al. 2025",
+    "title": "LZ • 4.2 tonne-years",
+    "doi": "10.1103/4dyc-z8zf",
+    "url": "https://doi.org/10.1103/4dyc-z8zf",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S09",
+    "by": "Ludlow et al. 2017",
+    "title": "CDM 銀河形成計算と加速度関係",
+    "doi": "10.1103/PhysRevLett.118.161103",
+    "url": "https://doi.org/10.1103/PhysRevLett.118.161103",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S10",
+    "by": "SPARC team 2016–20",
+    "title": "原データ・引用案内",
+    "doi": null,
+    "url": "https://astroweb.case.edu/SPARC/",
+    "verification": "配布ページ・実ファイル",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S11",
+    "by": "Biviano et al. 2026",
+    "title": "銀河団の力学と暗黒成分",
+    "doi": "10.1007/s00159-026-00174-x",
+    "url": "https://doi.org/10.1007/s00159-026-00174-x",
+    "verification": "レビュー書誌",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S12",
+    "by": "McGaugh 2011",
+    "title": "ガスの多い銀河のバリオン版 Tully–Fisher 則",
+    "doi": null,
+    "url": "https://arxiv.org/abs/1102.3913",
+    "verification": "抄録",
+    "checked": "2026-12-31",
+    "use": "書誌・事実の要約。原文・図版の転載なし。"
+  },
+  {
+    "id": "TB-002-S13",
+    "by": "Zwicky 1937",
+    "title": "かみのけ座銀河団の質量と光度",
+    "doi": "10.1086/143864",
+    "url": "https://doi.org/10.1086/143864",
+    "verification": "NED 掲載の論文概要",
+    "checked": "2026-12-31",
+    "use": "書誌と要約"
+  },
+  {
+    "id": "TB-002-S14",
+    "by": "US DOE Office of Science 2026",
+    "title": "LZ の別解析で報告された単一事象",
+    "doi": null,
+    "url": "https://www.energy.gov/science/articles/lz-sees-surprising-result-search-dark-matter",
+    "verification": "研究機関発表・2026年9月1日",
+    "checked": "2026-12-31",
+    "use": "書誌と要約"
+  },
+  {
+    "id": "TB-002-S15",
+    "by": "Famaey & McGaugh 2012",
+    "title": "MOND の現象論と相対論的拡張",
+    "doi": "10.12942/lrr-2012-10",
+    "url": "https://doi.org/10.12942/lrr-2012-10",
+    "verification": "レビュー・補間関数",
+    "checked": "2026-12-31",
+    "use": "書誌と要約"
+  }
+]
